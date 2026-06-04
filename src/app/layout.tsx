@@ -1,5 +1,6 @@
 import './globals.css';
 import type { ReactNode } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata = {
   metadataBase: new URL('https://balirustour.com'),
@@ -34,7 +35,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="ru">
       <head />
-      <body className="bg-white text-gray-900 antialiased" suppressHydrationWarning>{children}</body>
+      <body className="bg-white text-gray-900 antialiased" suppressHydrationWarning>
+        {children}
+        <SpeedInsights />
+      </body>
     </html>
   );
 }
