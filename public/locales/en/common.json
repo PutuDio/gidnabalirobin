@@ -1,0 +1,1133 @@
+{
+  "brand": "Gidna Bali Robin",
+  "whatsappNumber": "6281338033002",
+  "telegramUsername": "robiin27",
+  "hero": {
+    "headline": {
+      "en": "Discover The Real Bali With Local Russian-Speaking Guides",
+      "ru": "Откройте настоящий Бали с русскоговорящими гидами"
+    },
+    "subheadline": {
+      "en": "Private tour • Airport pickup • Custom trip • Local experience • Trusted service",
+      "ru": "Частные туры • Трансфер из аэропорта • Индивидуальные поездки • Местный опыт • Надежный сервис"
+    },
+    "exploreTours": {
+      "en": "Explore Tours",
+      "ru": "Исследовать туры"
+    },
+    "whatsappBooking": {
+      "en": "WhatsApp Booking",
+      "ru": "Бронирование в WhatsApp"
+    },
+    "bookingMessage": {
+      "en": "Hi Gidna Bali Robin,\nI would like to book a tour with the following details:\n\n📋 BOOKING DETAILS\n• Name: [Your Name]\n• Tour Package: [Package Name]\n• Date: [Tour Date]\n• Participants: [Number] Pax\n• Pickup Location / Hotel: [Hotel Name / Area]\n\n✨ CUSTOMIZATION & NOTES\n• Custom Itinerary: [Leave blank if you stick to the default package, or write your custom destinations here]\n• Special Request: [Any specific needs, e.g., baby car seat, dietary restrictions]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ хочу забронировать тур со следующими данными:\n\n📋 ДЕТАЛИ БРОНИРОВАНИЯ\n• Имя: [Ваше имя]\n• Тур: [Название тура]\n• Дата: [Дата тура]\n• Участники: [Количество] чел.\n• Место посадки / Отель: [Название отеля / район]\n\n✨ ПОЖЕЛАНИЯ И ПРИМЕЧАНИЯ\n• Индивидуальный маршрут: [Оставьте пустым, если вас устраивает стандартный пакет, или напишите свои пожелания]\n• Особые пожелания: [Например: детское кресло, диетические ограничения]\n\nСпасибо!"
+    }
+  },
+  "nav": {
+    "home": {
+      "en": "Home",
+      "ru": "Главная"
+    },
+    "destinations": {
+      "en": "Destinations",
+      "ru": "Направления"
+    },
+    "tourPackages": {
+      "en": "Tour Packages",
+      "ru": "Турпакеты"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "ru": "Галерея"
+    },
+    "about": {
+      "en": "About Me",
+      "ru": "О себе"
+    },
+    "testimonials": {
+      "en": "Testimonials",
+      "ru": "Отзывы"
+    },
+    "contact": {
+      "en": "Contact",
+      "ru": "Контакты"
+    },
+    "bookTour": {
+      "en": "Book Tour",
+      "ru": "Заказать тур"
+    }
+  },
+  "destinations": {
+    "title": {
+      "en": "Popular Destinations",
+      "ru": "Популярные Направления"
+    },
+    "items": [
+      {
+        "key": "ubud",
+        "en": "Ubud",
+        "ru": "Убуд",
+        "img": "/img/Rice terrace (Tegallalang).jpeg"
+      },
+      {
+        "key": "karangasem",
+        "en": "Karangasem",
+        "ru": "Карангасем",
+        "img": "/img/Tirta Gangga Kings Pools.jpeg"
+      },
+      {
+        "key": "nusaPenida",
+        "en": "Nusa Penida",
+        "ru": "Нуса Пенида",
+        "img": "/img/Diamond beach.jpeg"
+      }
+    ]
+  },
+  "tourPackages": {
+    "title": {
+      "en": "Tour Packages",
+      "ru": "Наши Туры"
+    },
+    "subtitle": {
+      "en": "Handpicked experiences across Bali's finest destinations",
+      "ru": "Лучшие маршруты по самым красивым местам Бали"
+    },
+    "bookNow": {
+      "en": "Book Now",
+      "ru": "Забронировать"
+    },
+    "startFrom": {
+      "en": "Starting from",
+      "ru": "Цена от"
+    },
+    "bookingMessage": {
+      "en": "Hi Gidna Bali Robin,\nI would like to book a tour with the following details:\n\n📋 BOOKING DETAILS\n• Name: [Your Name]\n• Tour Package: {{package}}\n• Date: [Tour Date]\n• Participants: [Number] Pax\n• Pickup Location / Hotel: [Hotel Name / Area]\n\n✨ CUSTOMIZATION & NOTES\n• Custom Itinerary: [Leave blank if you stick to the default package, or write your custom destinations here]\n• Special Request: [Any specific needs, e.g., baby car seat, dietary restrictions]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ хочу забронировать тур со следующими данными:\n\n📋 ДЕТАЛИ БРОНИРОВАНИЯ\n• Имя: [Ваше имя]\n• Тур: {{package}}\n• Дата: [Дата тура]\n• Участники: [Количество] чел.\n• Место посадки / Отель: [Название отеля / район]\n\n✨ ПОЖЕЛАНИЯ И ПРИМЕЧАНИЯ\n• Индивидуальный маршрут: [Оставьте пустым, если вас устраивает стандартный пакет, или напишите свои пожелания]\n• Особые пожелания: [Например: детское кресло, диетические ограничения]\n\nСпасибо!"
+    },
+    "items": [
+      {
+        "id": "ubud-tour",
+        "title": {
+          "en": "Ubud Tour",
+          "ru": "Тур в Убуд"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Air terjun(Ulu Petanu).jpeg",
+            "label": {
+              "en": "Ulu Petanu Waterfall",
+              "ru": "Водопад Улу Петану"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Rice terrace (Tegallalang).jpeg",
+            "label": {
+              "en": "Rice Terrace Tegallalang",
+              "ru": "Рисовые террасы Тегаллаланг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Pura(Holy water tample).jpeg",
+            "label": {
+              "en": "Holy Water Temple",
+              "ru": "Храм Святой Воды"
+            }
+          },
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780289045/Coffee_Plantation_yuimdt.mp4",
+            "label": {
+              "en": "Coffee Plantation",
+              "ru": "Кофейная плантация"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Ulu Petanu Waterfall",
+            "Rice Terrace Tegallalang",
+            "Holy Water Temple",
+            "Coffee Plantation"
+          ],
+          "ru": [
+            "Водопад Улу Петану",
+            "Рисовые террасы Тегаллаланг",
+            "Храм Святой Воды",
+            "Кофейная плантация"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "karangasem-tour",
+        "title": {
+          "en": "Karangasem Tour",
+          "ru": "Экскурсия по Карангасему"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Tirta Gangga.jpeg",
+            "label": {
+              "en": "Tirta Gangga(Water Place)",
+              "ru": "Тирта Ганга (Водное место)"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Taman Ujung.jpeg",
+            "label": {
+              "en": "Ujung Park",
+              "ru": "Парк Уджунг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Lempuyang.jpeg",
+            "label": {
+              "en": "Lempuyang Temple",
+              "ru": "Храм Лемпуянг"
+            }
+          },
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287885/Black_sand_beach_nlee1i.mp4",
+            "label": {
+              "en": "Black Sand Beach",
+              "ru": "Пляж с черным песком"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Tirta Gangga(Water Place)",
+            "Ujung Park",
+            "Lempuyang Temple",
+            "Black Sand Beach"
+          ],
+          "ru": [
+            "Тирта Ганга (Водное место)",
+            "Парк Уджунг",
+            "Храм Лемпуянг",
+            "Пляж с черным песком"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 125,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "activity-tour",
+        "title": {
+          "en": "Activity Tour",
+          "ru": "Активный тур"
+        },
+        "media": [
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780289037/ATV_brmrnj.mp4",
+            "label": {
+              "en": "ATV Ride",
+              "ru": "Квадроциклы "
+            }
+          },
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287896/Rafting_zbxqv9.mp4",
+            "label": {
+              "en": "Rafting",
+              "ru": "Рафтинг"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "ATV Ride",
+            "Rafting"
+          ],
+          "ru": [
+            "Квадроциклы (ATV)",
+            "Рафтинг"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kintamani-tour",
+        "title": {
+          "en": "Kintamani Tour",
+          "ru": "Тур Кинтамани"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Vulcano Batur.jpeg",
+            "label": {
+              "en": "Volcano Batur",
+              "ru": "Вулкан Батур"
+            }
+          },
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287885/Natural_Hot_spring_bayur_and_lake_batur_zq3mjd.mp4",
+            "label": {
+              "en": "Natural Hot Spring Bayur & Lake Batur",
+              "ru": "Бухта с природными горячими источниками Баюр и озеро Батур"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Kanto Lampo Waterfall.jpeg",
+            "label": {
+              "en": "Kanto Lampo Waterfall",
+              "ru": "Канто Лампо Водопад"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Volcano Batur",
+            "Lake Batur",
+            "Hot Spring Batur",
+            "Kanto Lampo Waterfall"
+          ],
+          "ru": [
+            "Вулкан Батур",
+            "Озеро Батур",
+            "Горячие источники Батур",
+            "Канто Лампо Водопад"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 90,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bedugul-tour",
+        "title": {
+          "en": "Bedugul Tour",
+          "ru": "Экскурсия по Бедугулу"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Tanah lot temple.jpeg",
+            "label": {
+              "en": "Tanah Lot Temple",
+              "ru": "Храм Танах Лот"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Jati luwih rice terrace.jpeg",
+            "label": {
+              "en": "Jatiluwih Rice Terrace",
+              "ru": "Рисовая терраса Jatiluwih"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Pura Ulundanu.jpeg",
+            "label": {
+              "en": "Ulun Danu Temple",
+              "ru": "Храм Улун Дану"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Tanah Lot Temple",
+            "Jatiluwih Rice Terrace",
+            "Ulun Danu Temple"
+          ],
+          "ru": [
+            "Храм Танах Лот",
+            "Рисовая терраса Jatiluwih",
+            "Храм Улун Дану"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 110,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nusa-penida-west",
+        "title": {
+          "en": "Nusa Penida — West",
+          "ru": "Нуса Пенида — Запад"
+        },
+        "media": [
+          {
+            "type": "video",
+            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287888/Snorkling_with_Manta_rcccdi.mp4",
+            "label": {
+              "en": "Snorkeling with Manta",
+              "ru": "Снорклинг с мантами"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Klingking beach.jpeg",
+            "label": {
+              "en": "Kelingking Beach",
+              "ru": "Пляж Клингкинг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Broken beach.jpeg",
+            "label": {
+              "en": "Broken Beach",
+              "ru": "Брокен Бич"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Anggel billabong beach2.jpeg",
+            "label": {
+              "en": "Angel Billabong Beach",
+              "ru": "Пляж Энджел Биллабонг"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Snorkeling",
+            "Kelingking Beach",
+            "Broken Beach",
+            "Angel Billabong Beach"
+          ],
+          "ru": [
+            "Снорклинг",
+            "Пляж Клингкинг",
+            "Брокен Бич",
+            "Пляж Энджел Биллабонг"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 80,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nusa-penida-east",
+        "title": {
+          "en": "Nusa Penida — East",
+          "ru": "Нуса Пенида — Восток"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Diamond beach.jpeg",
+            "label": {
+              "en": "Diamond Beach",
+              "ru": "Пляж Даймонд"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Atuh Beach.jpeg",
+            "label": {
+              "en": "Atuh Beach",
+              "ru": "Пляж Атух"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Tree House.jpeg",
+            "label": {
+              "en": "Tree House",
+              "ru": "Дом на дереве"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Diamond Beach",
+            "Atuh Beach",
+            "Tree House"
+          ],
+          "ru": [
+            "Пляж Даймонд",
+            "Пляж Атух",
+            "Дом на дереве"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 80,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "waterfall-tour",
+        "title": {
+          "en": "Waterfall Tour",
+          "ru": "Тур к Водопадам"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Tegenungan Waterfall.jpeg",
+            "label": {
+              "en": "Tegenungan Waterfall",
+              "ru": "Тегенунган Водопад"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Kanto Lampo Waterfall.jpeg",
+            "label": {
+              "en": "Kanto Lampo Waterfall",
+              "ru": "Канто Лампо Водопад"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Tukad Cepung Waterfall.jpeg",
+            "label": {
+              "en": "Tukad Cepung Waterfall",
+              "ru": "Тукад Цепунг Водопад"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Tegenungan Waterfall",
+            "Kanto Lampo Waterfall",
+            "Tukad Cepung Waterfall"
+          ],
+          "ru": [
+            "Тегенунган Водопад",
+            "Канто Лампо Водопад",
+            "Тукад Цепунг Водопад"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 persons",
+              "ru": "Макс 6 чел."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "title": {
+      "en": "Gallery",
+      "ru": "Галерея"
+    },
+    "subtitle": {
+      "en": "Moments captured across Bali",
+      "ru": "Моменты со всего Бали"
+    },
+    "photosLabel": {
+      "en": "Photos",
+      "ru": "Фото"
+    },
+    "videosLabel": {
+      "en": "Videos",
+      "ru": "Видео"
+    },
+    "images": [
+      {
+        "img": "/img/Gallery/Gallery.jpeg",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (1).jpeg",
+        "en": "Serangan Beach",
+        "ru": "Пляж Серанган"
+      },
+      {
+        "img": "/img/Gallery/Gallery (2).jpeg",
+        "en": "Serangan Beach",
+        "ru": "Пляж Серанган"
+      },
+      {
+        "img": "/img/Gallery/Gallery (3).jpeg",
+        "en": "Ulun Danu Temple",
+        "ru": "Храм Улун Дану"
+      },
+      {
+        "img": "/img/Gallery/Gallery (4).jpeg",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (5).jpeg",
+        "en": "Singapadu Village (Ubud)",
+        "ru": "Деревня Сингападу (Убуд)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (6).jpeg",
+        "en": "Rice Terrace Tegallalang",
+        "ru": "Рисовые террасы Тегаллаланг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (7).jpeg",
+        "en": "Tanah Lot Temple",
+        "ru": "Храм Танах Лот"
+      },
+      {
+        "img": "/img/Gallery/Gallery (8).jpeg",
+        "en": "Rice Terrace Jatiluwih",
+        "ru": "Рисовые террасы Джатилувих"
+      },
+      {
+        "img": "/img/Gallery/Gallery (9).jpeg",
+        "en": "Jimbaran",
+        "ru": "Джимбаран"
+      },
+      {
+        "img": "/img/Gallery/Gallery (10).jpeg",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (11).jpeg",
+        "en": "Batuan Village (Ubud)",
+        "ru": "Деревня Батуан (Убуд)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (12).jpeg",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "img": "/img/Gallery/Gallery (13).jpeg",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "img": "/img/Gallery/Gallery (14).jpeg",
+        "en": "Volcano Batur",
+        "ru": "Вулкан Батур"
+      },
+      {
+        "img": "/img/Gallery/Gallery (15).jpeg",
+        "en": "Tibumana Waterfall (Gianyar)",
+        "ru": "Водопад Тибумана (Гианьяр)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (16).jpeg",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (17).jpeg",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (18).jpeg",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (19).jpeg",
+        "en": "Rice Terrace Tegallalang",
+        "ru": "Рисовые террасы Тегаллаланг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (20).jpeg",
+        "en": "Nusa Penida Port",
+        "ru": "Порт Нуса Пенида"
+      },
+      {
+        "img": "/img/Gallery/Gallery (21).jpeg",
+        "en": "Ulun Danu Temple",
+        "ru": "Храм Улун Дану"
+      },
+      {
+        "img": "/img/Gallery/Gallery (22).jpeg",
+        "en": "Lempuyang Temple",
+        "ru": "Храм Лемпуянг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (23).jpeg",
+        "en": "Nusa Penida — East",
+        "ru": "Нуса Пенида — Восток"
+      },
+      {
+        "img": "/img/Gallery/Gallery (24).jpeg",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      }
+    ],
+    "videos": [
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290857/Gallery_1_hf4yvw.mp4",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290846/Gallery_2_o8g02l.mp4",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290854/Gallery_3_rqmiku.mp4",
+        "en": "Reptile Park",
+        "ru": "Парк Рептилий"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290849/Gallery_4_hu0cl8.mp4",
+        "en": "Group Tour",
+        "ru": "Групповой Тур"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290853/Gallery_5_dj8zwu.mp4",
+        "en": "Nusa Penida Port",
+        "ru": "Порт Нуса Пенида"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780380588/Gallery_6_c99kiv.mp4",
+        "en": "Ujung Park",
+        "ru": "Парк Уджунг"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537937/Restorant_hk3bjx.mp4",
+        "en": "Restaurant",
+        "ru": "Ресторан"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780407010/Gallery_7_icgv52.mov",
+        "en": "Nusa Penida",
+        "ru": "Нуса Пенида"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537937/Melukad_smd78m.mp4",
+        "en": "Melukat",
+        "ru": "Мелукат"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537936/Rafting_x4lxtb.mp4",
+        "en": "Rafting",
+        "ru": "Рафтинг"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537936/Sanur_Port_b3ouah.mp4",
+        "en": "Sanur Port",
+        "ru": "Порт Санур"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537934/ATV_bw7vhk.mp4",
+        "en": "ATV",
+        "ru": "АТВ"
+      },
+      {
+        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537951/Pantai_Melasti_r00bgx.mp4",
+        "en": "Weadding Ceremony",
+        "ru": "Церемония бракосочетания"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": {
+      "en": "What Our Guests Say",
+      "ru": "Отзывы Наших Гостей"
+    },
+    "readMore": {
+      "en": "Read full review",
+      "ru": "Читать полностью"
+    },
+    "close": {
+      "en": "Close",
+      "ru": "Закрыть"
+    },
+    "tourLabel": {
+      "en": "Tour",
+      "ru": "Тур"
+    },
+    "items": [
+      {
+        "name": "Екатерина Качеткова",
+        "avatar": "/img/TsProfile/profile 1.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Now we have a friend and helper in Bali. The day was a 5+!",
+          "ru": "Теперь и на Бали у нас есть друг и помощник. День прошёл на 5+!"
+        },
+        "full": {
+          "en": [
+            "Thank you to our guide for the wonderful experience and the fantastic tour. My husband and I were met at the hotel, and we headed to the beautiful island of Nusa Penida. We didn't have to worry about lines or other details — the guide took care of everything for us.",
+            "Beautiful photos and locations, a delicious lunch, and a ton of memories. The day was a 5+. Now we have a friend and helper in Bali, too. Thank you."
+          ],
+          "ru": [
+            "Благодарю нашего гида за восторг и прекрасную экскурсию. Нас с мужем встретили в отеле и мы поехали на прекрасный остров Нуса Пенида. Не думали про очереди и прочие мелочи, за нас всё сделал гид.",
+            "Прекрасные фотографии и локации, вкусный обед и куча впечатлений. День прошёл на 5+. Теперь и на Бали у нас есть друг и помощник. Благодарим."
+          ]
+        }
+      },
+      {
+        "name": "Maria",
+        "avatar": "/img/TsProfile/profile 3.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "He manages to fit the unfittable into our itinerary — temple, rice fields, zipline, all in one day!",
+          "ru": "Не знаю как, но он умудряется впихнуть «невпихиваемое» в нашу программу — всё в один день!"
+        },
+        "full": {
+          "en": [
+            "I believe that 50% of the impressions from a trip abroad depend on a well-crafted program. In Bali, that was handled by our extraordinary guide Robin — a Balinese man who speaks Russian fluently, is well-educated, and deeply passionate about Russian culture.",
+            "Incredibly warm and client-focused. He somehow manages to fit the unfittable into our itinerary! In one day we visited a unique temple, rice fields, did a zipline over them, visited the filming location of Julia Roberts, a bird park and a monkey forest.",
+            "And everything was perfectly connected. If you ever go there, I'll share his contact with you."
+          ],
+          "ru": [
+            "Я считаю, что 50 процентов впечатлений от поездки в другую страну зависит от грамотно составленной программы. За это на Бали у нас отвечает необыкновенный гид.",
+            "Робин — балиец, прекрасно говорит по-русски, образованный, увлеченный русской культурой. Невероятно душевный и клиентоориентированный.",
+            "Не знаю как, но он умудряется впихнуть «невпихиваемое» в нашу программу! В один день мы можем увидеть уникальный храм, рисовые поля и прокатиться на Зиплайне над ними, посетить место, где снималась Джулия Робертс, парк птиц и лес обезьян. Причем вся эта «разнородность» чудесно бьется друг с другом, и крайне важно: все по пути. Если вдруг соберетесь в эти края, с ревностью, но контакт дам."
+          ]
+        }
+      },
+      {
+        "name": "Александр Федоров & Олег Грищенков",
+        "avatar": "/img/TsProfile/profile 2.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin turned out to be not just a guide, but a caring friend who helped us organize our days comfortably.",
+          "ru": "Робин оказался не просто гидом, а отзывчивым другом, который помог нам с комфортом организовать дни."
+        },
+        "full": {
+          "en": [
+            "We want to express our immense gratitude to our guide Robin for the amazing sightseeing tours around Bali! We saw Uluwatu Temple, rice terraces, Tegenungan Waterfall and many other attractions.",
+            "Robin is a true professional. He knows the history and culture of the island perfectly and speaks Russian fluently. The route was planned perfectly — we saw the main sights while avoiding tourist crowds. He told us about every location in the most interesting way and answered all our questions. Being with him was incredibly comfortable and safe.",
+            "Robin always helped us take beautiful photos. The car was clean with working AC. Robin turned out to be not just a guide, but a caring friend who helped us organize our days comfortably, adapted to our pace and even suggested where to buy the best local souvenirs. If you're going to Bali and want to fall in love with this island — we highly recommend Robin!"
+          ],
+          "ru": [
+            "Хотим выразить огромную благодарность нашему гиду Робину за потрясающие обзорные экскурсии по Бали! Мы увидели храм Улувату, рисовые террасы, водопад Тегенунган и многие другие достопримечательности.",
+            "Робин — настоящий профессионал своего дела. Он отлично знает историю, культуру острова, прекрасно владеет русским языком. Маршрут был составлен идеально: мы увидели главные достопримечательности, но при этом избежали толп туристов. Особенно хочется отметить, что Робин очень интересно рассказывал обо всех локациях и отвечал на любые наши вопросы. С ним было невероятно комфортно и безопасно.",
+            "Робин всегда помогал нам делать красивые фотографии. Машина чистая, с исправным кондиционером. Робин оказался не просто гидом, а отзывчивым другом, который помог нам с комфортом организовать дни, подстраивался под наш темп и даже подсказал, где купить лучшие местные сувениры. Если вы собираетесь на Бали и хотите влюбиться в этот остров, очень рекомендуем Робина!"
+          ]
+        }
+      },
+      {
+        "name": "Yulia",
+        "avatar": "/img/TsProfile/profile 9.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin even organized photo sessions at every stop. I sincerely recommend him as the best guide!",
+          "ru": "Робин ещё и фотосессии устраивал на всех остановках. Искренне рекомендую его как лучшего гида!"
+        },
+        "full": {
+          "en": [
+            "Our guide in Bali was Robin. The trips were organized in the best possible way. All our wishes and preferences were taken into account. Beautiful locations. Robin also organized photo sessions at every stop.",
+            "Along the way there were interesting conversations — we learned a lot of new things about life in Indonesia. I sincerely recommend Robin as the best guide! We have the most pleasant impressions from the excursions!"
+          ],
+          "ru": [
+            "Нашим гидом на Бали был Робин. Поездки были организованы лучшим образом. Учтены все наши желания и предпочтения. Красивые локации. Робин еще и фотосессии устраивал на всех остановках.",
+            "По дороге интересная беседа — много нового узнали о жизни в Индонезии. Искренне рекомендую Робина как лучшего гида! У нас остались самые приятные впечатления от экскурсий!"
+          ]
+        }
+      },
+      {
+        "name": "Kira Harina",
+        "avatar": "/img/TsProfile/profile 10.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Thanks to him, we took some amazing photos, had a great lunch, and had a fantastic time on the trip without a single stress. The day was absolutely perfect!",
+          "ru": "Благодаря ему мы сделали шикарные фотографии, отлично пообедали и получили максимум удовольствия от поездки без малейшего стресса. День прошел просто на пять с плюсом!"
+        },
+        "full": {
+          "en": [
+            "I want to say a huge thank you to our guide for the flood of wonderful emotions and the perfectly planned tour. In the morning, my husband and I were picked up right from the hotel, and we set off on a stunning itinerary, visiting the majestic Pura Uluwatu Temple and the magnificent Garuda Wisnu Kencana Cultural Park. We also stopped at the beautiful beaches of Melasti and Geger, where the views are simply breathtaking.",
+            "We didn't have to worry about tickets, lines, or any other logistical hassles at all, since the guide took care of absolutely everything.",
+            "I'd especially like to highlight his thoughtfulness and professionalism. Uluwatu is home to some rather cheeky, mischievous monkeys, but our guide confidently led us through all the tricky spots, constantly advising us on how to behave, and literally protected us from these tailed thieves.",
+            "Thanks to him, we took some fantastic photos, had a great lunch, and got the most out of the trip without a shred of stress. The day was simply a five-star experience! We're so glad that we now have a reliable friend and wonderful helper in Bali. Thank you so much, Robin. See you again soon!"
+          ],
+          "ru": [
+            "Хочу сказать огромное спасибо нашему гиду за море восторженных эмоций и идеально спланированную экскурсию. Утром нас с мужем забрали прямо от отеля, и мы отправились по потрясающему маршруту, посетив величественный храм Пура Улувату и грандиозный парк культуры Гаруда Вишну Кенчана. Кроме того, мы заехали на красивейшие пляжи Меласти и Гегер, где виды просто захватывают дух.",
+            "Мы вообще не думали про билеты, очереди и прочую организационную суету, так как гид абсолютно все взял на себя.",
+            "Отдельно хочется подчеркнуть его заботу и профессионализм. В Улувату обитают довольно наглые обезьяны-хулиганки, но наш сопровождающий уверенно провел нас через все сложные места, постоянно подсказывал, как себя вести, и буквально охранял нас от этих хвостатых воришек.",
+            "Благодаря ему мы сделали шикарные фотографии, отлично пообедали и получили максимум удовольствия от поездки без малейшего стресса. День прошел просто на пять с плюсом! Очень рады, что теперь на Бали у нас есть надежный друг и замечательный помощник. Сердечно благодарим, Робин. До новых встреч!"
+          ]
+        }
+      },
+      {
+        "name": "DINA, ALIYA & ELYA",
+        "avatar": "/img/TsProfile/profile 4.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "You took care of all our requests and even our whims—thanks to you, we felt calm and safe in every situation. Thanks to you, Bali became an even warmer, more carefree, and more memorable experience for us",
+          "ru": "Ты выполнял все наши просьбы и даже капризы — благодаря тебе мы чувствовали себя спокойно и безопасно в любой ситуации. Благодаря тебе Бали стал для нас ещё более тёплым, лёгким и запоминающимся"
+        },
+        "full": {
+          "en": [
+            "We want to thank you from the bottom of our hearts 🤍 You're truly a wonderful person! Thank you for being with us all these days, helping us and guiding us on all our excursions, and for taking us on every single one of our planned routes without fail.",
+            "You fulfilled all our requests and even our whims 😅 — thanks to you, we felt calm and safe in every situation. A special thank you for the comfortable rides — you drove us so much, always carefully and with care 🙏",
+            "Thanks to you, Bali became even warmer, easier, and more memorable for us. We wish you good health, great tourists, and nothing but success in your work! Thank you for everything ✨ Sincerely, Dina, Aliya, Elia 🤍"
+          ],
+          "ru": [
+            "Хотим от всей души поблагодарить тебя 🤍 Ты действительно прекрасный человек! Спасибо за то, что ты был с нами все эти дни, помогал и сопровождал нас на всех экскурсиях, а также выполнял все наши запланированные маршруты без исключения.",
+            "Ты выполнял все наши просьбы и даже капризы 😅 — благодаря тебе мы чувствовали себя спокойно и безопасно в любой ситуации. Отдельное спасибо за комфортные поездки — ты столько нас возил, всегда аккуратно и с заботой 🙏",
+            "Благодаря тебе Бали стал для нас ещё более тёплым, лёгким и запоминающимся. Желаем тебе здоровья, хороших туристов и только успехов в работе! Спасибо за всё ✨ С уважением, Дина, Алия, Эля 🤍"
+          ]
+        }
+      },
+      {
+        "name": "Olga",
+        "avatar": "/img/TsProfile/profile 6.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Private tours with Robin are top-notch. Everything is as comfortable as possible, really interesting, and just awesome!",
+          "ru": "Индивидуальные экскурсии с Робином — это самый высший уровень. Всё проходит максимально комфортно, очень интересно и просто супер!"
+        },
+        "full": {
+          "en": [
+            "Check out this absolutely amazing place — Ujung Park — it's so beautiful! My guide, Robin, took me here for a private tour. I highly recommend it: if you ever visit Bali, be sure to contact him.",
+            "Everything was so comfortable, and the tour was incredible and fascinating. It was truly amazing — I really recommend it!"
+          ],
+          "ru": [
+            "Посмотрите на это потрясающее место — парк Уджунг — он просто великолепен! Мой гид Робин провел меня по нему в рамках индивидуальной экскурсии. Очень рекомендую: если вы когда-нибудь окажетесь на Бали, обязательно свяжитесь с ним.",
+            "Все прошло очень комфортно, а экскурсия была просто невероятной и увлекательной. Это было действительно потрясающе — я настоятельно рекомендую!"
+          ]
+        }
+      },
+      {
+        "name": "Екатерина",
+        "avatar": "/img/TsProfile/profile 8.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Thanks to Robin, our long-awaited trip went incredibly smoothly. Everything went very quickly, easily, and as comfortably as possible!",
+          "ru": "Благодаря Робину наше долгожданное путешествие прошло невероятно гладко. Всё было очень быстро, легко и максимально комфортно!"
+        },
+        "full": {
+          "en": [
+            "We'd like to thank Robin for all the amazing experiences 🙏 Every time we visit our favorite island, we're greeted by the coolest guide!",
+            "He always makes us feel at ease, with his sense of humor and that incredible Balinese energy. We wholeheartedly recommend Robin to everyone!!!"
+          ],
+          "ru": [
+            "Хотим поблагодарить Робина за массу новых впечатлений 🙏 Каждый раз, приезжая на наш любимый остров, нас встречает самый крутой гид!",
+            "Всегда комфортно, с его чувством юмора и этой невероятной балийской энергетикой. Искренне рекомендуем Робина всем!!!"
+          ]
+        }
+      },
+      {
+        "name": "Anastasya",
+        "avatar": "/img/TsProfile/profile 5.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin is an amazing and the absolute best guide, who is truly in love with his island. Traveling with him is so comfortable and easy, it feels as if we’ve known each other for a long time!",
+          "ru": "Робин — потрясающий и самый лучший гид, искренне влюбленный в свой остров. С ним очень комфортно и легко путешествовать, словно мы знакомы уже давно!"
+        },
+        "full": {
+          "en": [
+            "A wonderful, amazing, and the absolute best guide, truly in love with his island. We have been to Bali twice, and both times we explored the island with Robin. It was incredibly fun and exciting.",
+            "Robin is a wonderful person, very pleasant to talk to, and traveling with him is so comfortable and easy, it feels as if we've known each other for a long time. Thank you for our unforgettable emotions and warm welcome. We will definitely come back. Bali is forever in my heart!"
+          ],
+          "ru": [
+            "Замечательный, потрясающий, самый лучший гид, влюбленный в свой остров. Были на Бали 2 раза и оба раза изучали остров с Робином. Это было необыкновенно весело и увлекательно.",
+            "Робин чудесный человек, приятный в общении, с ним очень комфортно и легко путешествовать, словно мы знакомы уже давно. Спасибо за наши незабываемые эмоции и теплый прием. Обязательно еще вернемся. Бали навсегда в моем сердце!"
+          ]
+        }
+      },
+      {
+        "name": "Natalia",
+        "avatar": "/img/TsProfile/profile 7.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin, thank you and thank life for our meeting and for traveling through Bali with you! You're an amazing guide",
+          "ru": "Робин, благодарю и благодарю судьбу за нашу встречу и за путешествие по Бали с тобой! Ты потрясающий гид"
+        },
+        "full": {
+          "en": [
+            "Ooooh! Robin the guide is a story in and of himself — a very interesting, informative, engaging, and fun part of my trip to Bali. We were a group of six girls. We were introduced to him once we arrived. And we hit it off IMMEDIATELY.",
+            "Robin speaks Russian fluently. He really enjoys guiding travelers through his home country. Every tour has that special touch that makes traveling with him unforgettable.",
+            "When I was planning the trip, I researched lesser-known tourist spots. I saved all of this, and once we were there, Robin and I put together an itinerary for our stay, taking our wishes into account. Robin is responsive to our wishes and suggests authentic places himself.",
+            "We managed to see a lot, attend festivals, watch sunrises and sunsets, swim in the ocean, and sample local cuisine in chic restaurants with views of Bali's diverse landscapes. He surrounded us with care and attention. We felt safe and experienced immense joy and peace of mind while being with Robin.",
+            "We were in Bali in the fall of 2019, and I still keep in touch with him via messaging apps. And it's so nice and heartwarming. Traveling with Robin means kind, exciting memories that will last a lifetime."
+          ],
+          "ru": [
+            "Оооо! Гид Робин — это целая история сама по себе — очень интересная, познавательная, увлекательная и веселая часть моей поездки на Бали. Нас было шесть девушек. С ним нас познакомили сразу по приезду. И мы СРАЗУ же нашли общий язык.",
+            "Робин свободно говорит по-русски. Ему действительно нравится знакомить путешественников со своей родной страной. Каждая экскурсия с ним отличается особым шармом, благодаря которому путешествие с ним становится незабываемым.",
+            "Когда я планировала поездку, я искала малоизвестные туристические места. Я сохранила всю эту информацию, и как только мы оказались на месте, мы с Робином составили маршрут нашего пребывания, учитывая наши пожелания. Робин внимательно относится к нашим пожеланиям и сам предлагает аутентичные места.",
+            "Нам удалось увидеть многое: побывать на фестивалях, полюбоваться восходами и закатами, поплавать в океане и попробовать блюда местной кухни в шикарных ресторанах с видом на разнообразные пейзажи Бали. Он окружал нас заботой и вниманием. Мы чувствовали себя в безопасности и испытывали огромную радость и душевное спокойствие, находясь рядом с Робином.",
+            "Мы были на Бали осенью 2019 года, и я до сих пор поддерживаю с ним связь через мессенджеры. И это так приятно и трогательно. Путешествие с Робином — это добрые, яркие воспоминания, которые останутся на всю жизнь."
+          ]
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": {
+      "en": "Gidna Bali Robin",
+      "ru": "Гид на Бали Робин"
+    },
+    "description": [
+      {
+        "en": "I am a licensed Russian-speaking tour guide in Bali, dedicated to helping travelers enjoy a comfortable, relaxing, and unforgettable journey around the Island of the Gods.",
+        "ru": "Я лицензированный русскоговорящий гид на Бали, который поможет вам комфортно, спокойно и интересно познакомиться с красотой острова Бали."
+      },
+      {
+        "en": "I provide private Bali tours tailored to your travel style and preferences, including nature trips, cultural experiences, beaches, sunset spots, and hidden gems across the island.",
+        "ru": "Я предлагаю индивидуальные туры по самым интересным местам острова: природа, культура, пляжи, красивые закаты и скрытые уголки Бали. Все путешествия подбираются индивидуально под ваши пожелания и стиль отдыха."
+      },
+      {
+        "en": "I also offer reliable airport transfer services from the airport to your hotel and back, ensuring your trip in Bali is smooth and convenient from the very beginning.",
+        "ru": "Также я предоставляю услуги трансфера из аэропорта в отель и обратно, чтобы ваше путешествие было удобным с первого дня пребывания на Бали."
+      }
+    ],
+    "mission": {
+      "en": "Every tour is designed to be flexible, personal, and enjoyable — so you can experience Bali without worries. «More than just a tour, experience Bali like a local.»",
+      "ru": "Моя цель — сделать ваш отдых максимально комфортным, гибким и незабываемым.«Больше чем просто тур — почувствуйте Бали как местный житель.»"
+    },
+    "image": "/img/Profile.jpeg",
+    "imageAlt": {
+      "en": "Russian Bali Journey Team",
+      "ru": "Команда Russian Bali Journey"
+    },
+    "badge": {
+      "value": "20+",
+      "label": {
+        "en": "Years Experience",
+        "ru": "Лет опыта"
+      }
+    }
+  },
+  "contact": {
+    "title": {
+      "en": "Contact Me",
+      "ru": "Связаться со мной"
+    },
+    "description": {
+      "en": "Ready to plan your dream Bali trip? Reach out to me anytime.",
+      "ru": "Готовы спланировать поездку своей мечты на Бали? Свяжитесь со мной в любое время."
+    },
+    "whatsappButton": {
+      "en": "Chat on WhatsApp",
+      "ru": "Написать в WhatsApp"
+    },
+    "message": {
+      "en": "Hi Gidna Bali Robin,\nI visited your website and would like to inquire about planning a trip to Bali.\n\n📋 GENERAL INQUIRY\n• Name: [Your Name]\n• Estimated Travel Dates: [e.g., October 2026 / Specific Dates]\n• Number of Guests: [Number] People\n\n💬 I NEED HELP WITH:\n(Please chat/type below which one you prefer)\n1. Creating a fully customized itinerary from scratch.\n2. Asking general questions about your day-tour services.\n3. Airport pickup / transport-only rental.\n\nMy Message / Questions: [Type your questions or desired destinations here]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ посетил(а) ваш сайт и хочу узнать о планировании поездки на Бали.\n\n📋 ОБЩИЙ ЗАПРОС\n• Имя: [Ваше имя]\n• Примерные даты поездки: [напр., октябрь 2026 / конкретные даты]\n• Количество гостей: [Число] чел.\n\n💬 МНЕ НУЖНА ПОМОЩЬ С:\n(Напишите ниже, что вас интересует)\n1. Создание индивидуального маршрута с нуля.\n2. Общие вопросы об однодневных турах.\n3. Трансфер из аэропорта / аренда транспорта.\n\nМой вопрос / сообщение: [Напишите ваши вопросы или желаемые направления]\n\nСпасибо!"
+    },
+    "telegramButton": {
+      "en": "Chat on Telegram",
+      "ru": "Написать в Telegram"
+    },
+    "telegramMessage": {
+      "en": "Hi Gidna Bali Robin,\nI visited your website and would like to inquire about planning a trip to Bali.\n\n📋 GENERAL INQUIRY\n• Name: [Your Name]\n• Estimated Travel Dates: [e.g., October 2026 / Specific Dates]\n• Number of Guests: [Number] People\n\n💬 I NEED HELP WITH:\n(Please chat/type below which one you prefer)\n1. Creating a fully customized itinerary from scratch.\n2. Asking general questions about your day-tour services.\n3. Airport pickup / transport-only rental.\n\nMy Message / Questions: [Type your questions or desired destinations here]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ посетил(а) ваш сайт и хочу узнать о планировании поездки на Бали.\n\n📋 ОБЩИЙ ЗАПРОС\n• Имя: [Ваше имя]\n• Примерные даты поездки: [напр., октябрь 2026 / конкретные даты]\n• Количество гостей: [Число] чел.\n\n💬 МНЕ НУЖНА ПОМОЩЬ С:\n(Напишите ниже, что вас интересует)\n1. Создание индивидуального маршрута с нуля.\n2. Общие вопросы об однодневных турах.\n3. Трансфер из аэропорта / аренда транспорта.\n\nМой вопрос / сообщение: [Напишите ваши вопросы или желаемые направления]\n\nСпасибо!"
+    }
+  },
+  "footer": {
+    "description": {
+      "en": "Premium tailored itineraries, luxury airport transfers, and authentic cultural tours led by experienced Russian-speaking guides.",
+      "ru": "Индивидуальные маршруты премиум-класса, трансферы и культурные туры с опытными русскоговорящими гидами."
+    },
+    "socialDesc": {
+      "en": "Follow our journeys and get daily updates from the Island of Gods.",
+      "ru": "Следите за нашими путешествиями и получайте обновления с Острова Богов."
+    },
+    "social": {
+      "en": "Follow Me On",
+      "ru": "Подписывайтесь на меня"
+    },
+    "allRights": {
+      "en": "All rights reserved.",
+      "ru": "Все права защищены."
+    }
+  },
+  "weather": {
+    "label": {
+      "en": "Bali Weather",
+      "ru": "Погода на Бали"
+    },
+    "sunny": {
+      "en": "Warm & Sunny",
+      "ru": "Солнечно и тепло"
+    },
+    "cloudy": {
+      "en": "Partly Cloudy",
+      "ru": "Переменная облачность"
+    },
+    "rainy": {
+      "en": "Rainy",
+      "ru": "Дождливо"
+    }
+  }
+}
