@@ -5,40 +5,23 @@ import { useState, useEffect } from 'react';
 
 export default function Hero() {
   const { t, whatsappNumber } = useTranslation('common');
-  const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth < 768);
-    check();
-    window.addEventListener('resize', check);
-    return () => window.removeEventListener('resize', check);
-  }, []);
-
   // ✅ FIX: headline & waMessage dari common.json via t(), tidak ada hardcode bahasa
   const waLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(t('hero.bookingMessage'))}`;
 
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Video (desktop only) / Poster Image (mobile) */}
-      {isMobile ? (
-        <img
-          src="https://res.cloudinary.com/dbp4k7mal/video/upload/so_0,w_800,q_auto/v1780287899/Bali_xdjq0y.jpg"
-          alt="Bali landscape"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-      ) : (
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          poster="https://res.cloudinary.com/dbp4k7mal/video/upload/so_0,w_1280,q_auto/v1780287899/Bali_xdjq0y.jpg"
-          className="absolute inset-0 w-full h-full object-cover"
-        >
-          <source src="/videos/Bali_xdjq0y.mp4" type="video/mp4" />
-        </video>
-      )}
+      {/* Background Video (plays on all devices) */}
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        poster="https://res.cloudinary.com/dbp4k7mal/video/upload/so_0,w_1280,q_auto/v1780287899/Bali_xdjq0y.jpg"
+        className="absolute inset-0 w-full h-full object-cover"
+      >
+        <source src="/videos/Bali_xdjq0y.mp4" type="video/mp4" />
+      </video>
 
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/20 z-10" />
 
