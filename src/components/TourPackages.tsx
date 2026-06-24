@@ -62,7 +62,7 @@ function MediaSlider({ media, lang, isHovered }: {
           exit={{ opacity: 0, scale: 0.97 }} transition={{ duration: 0.45 }}>
           {current.type === 'video' ? (
             <video ref={videoRef} src={current.src} className="w-full h-full object-cover"
-              autoPlay muted playsInline onEnded={handleVideoEnded} />
+              autoPlay muted playsInline preload="none" onEnded={handleVideoEnded} />
           ) : (
             <Image src={current.src} alt={current.label[lang]} fill
               className="object-cover transition-transform duration-700"

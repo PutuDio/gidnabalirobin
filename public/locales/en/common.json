@@ -139,7 +139,7 @@
           },
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780289045/Coffee_Plantation_yuimdt.mp4",
+            "src": "/videos/Coffee_Plantation_yuimdt.mp4",
             "label": {
               "en": "Coffee Plantation",
               "ru": "Кофейная плантация"
@@ -207,7 +207,7 @@
           },
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287885/Black_sand_beach_nlee1i.mp4",
+            "src": "/videos/Black_sand_beach_nlee1i.mp4",
             "label": {
               "en": "Black Sand Beach",
               "ru": "Пляж с черным песком"
@@ -251,7 +251,7 @@
         "media": [
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780289037/ATV_brmrnj.mp4",
+            "src": "/videos/ATV_brmrnj.mp4",
             "label": {
               "en": "ATV Ride",
               "ru": "Квадроциклы "
@@ -259,7 +259,7 @@
           },
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287896/Rafting_zbxqv9.mp4",
+            "src": "/videos/Rafting_zbxqv9.mp4",
             "label": {
               "en": "Rafting",
               "ru": "Рафтинг"
@@ -307,7 +307,7 @@
           },
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287885/Natural_Hot_spring_bayur_and_lake_batur_zq3mjd.mp4",
+            "src": "/videos/Natural_Hot_spring_bayur_and_lake_batur_zq3mjd.mp4",
             "label": {
               "en": "Natural Hot Spring Bayur & Lake Batur",
               "ru": "Бухта с природными горячими источниками Баюр и озеро Батур"
@@ -417,7 +417,7 @@
         "media": [
           {
             "type": "video",
-            "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780287888/Snorkling_with_Manta_rcccdi.mp4",
+            "src": "/videos/Snorkling_with_Manta_rcccdi.mp4",
             "label": {
               "en": "Snorkeling with Manta",
               "ru": "Снорклинг с мантами"
@@ -740,67 +740,67 @@
     ],
     "videos": [
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290857/Gallery_1_hf4yvw.mp4",
+        "src": "/videos/Gallery_1_hf4yvw.mp4",
         "en": "Coffee Plantation",
         "ru": "Кофейная Плантация"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290846/Gallery_2_o8g02l.mp4",
+        "src": "/videos/Gallery_2_o8g02l.mp4",
         "en": "Coffee Plantation",
         "ru": "Кофейная Плантация"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290854/Gallery_3_rqmiku.mp4",
+        "src": "/videos/Gallery_3_rqmiku.mp4",
         "en": "Reptile Park",
         "ru": "Парк Рептилий"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290849/Gallery_4_hu0cl8.mp4",
+        "src": "/videos/Gallery_4_hu0cl8.mp4",
         "en": "Group Tour",
         "ru": "Групповой Тур"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780290853/Gallery_5_dj8zwu.mp4",
+        "src": "/videos/Gallery_5_dj8zwu.mp4",
         "en": "Nusa Penida Port",
         "ru": "Порт Нуса Пенида"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780380588/Gallery_6_c99kiv.mp4",
+        "src": "/videos/Gallery_6_c99kiv.mp4",
         "en": "Ujung Park",
         "ru": "Парк Уджунг"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537937/Restorant_hk3bjx.mp4",
+        "src": "/videos/Restorant_hk3bjx.mp4",
         "en": "Restaurant",
         "ru": "Ресторан"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780407010/Gallery_7_icgv52.mov",
+        "src": "/videos/Gallery_7_icgv52.mov",
         "en": "Nusa Penida",
         "ru": "Нуса Пенида"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537937/Melukad_smd78m.mp4",
+        "src": "/videos/Melukad_smd78m.mp4",
         "en": "Melukat",
         "ru": "Мелукат"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537936/Rafting_x4lxtb.mp4",
+        "src": "/videos/Rafting_x4lxtb.mp4",
         "en": "Rafting",
         "ru": "Рафтинг"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537936/Sanur_Port_b3ouah.mp4",
+        "src": "/videos/Sanur_Port_b3ouah.mp4",
         "en": "Sanur Port",
         "ru": "Порт Санур"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537934/ATV_bw7vhk.mp4",
+        "src": "/videos/ATV_bw7vhk.mp4",
         "en": "ATV",
         "ru": "АТВ"
       },
       {
-        "src": "https://res.cloudinary.com/dbp4k7mal/video/upload/q_auto/f_auto/v1780537951/Pantai_Melasti_r00bgx.mp4",
+        "src": "/videos/Pantai_Melasti_r00bgx.mp4",
         "en": "Weadding Ceremony",
         "ru": "Церемония бракосочетания"
       }

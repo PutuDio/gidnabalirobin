@@ -330,6 +330,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
               playsInline
               muted={muted}
               autoPlay
+              preload="none"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
             <p className="absolute bottom-4 left-0 right-0 text-center text-white text-xs font-bold drop-shadow px-3 leading-snug">
@@ -412,6 +413,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
                     className="w-full h-full object-cover"
                     playsInline
                     muted
+                    preload="none"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10 pointer-events-none" />
                   <motion.p
