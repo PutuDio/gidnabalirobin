@@ -17,10 +17,10 @@ export default function Hero() {
         muted
         playsInline
         preload="auto"
-        poster="https://res.cloudinary.com/dbp4k7mal/video/upload/so_0,w_1280,q_auto/v1780287899/Bali_xdjq0y.jpg"
+        poster="/videos/Bg-banner_poster.webp"
         className="absolute inset-0 w-full h-full object-cover"
       >
-        <source src="/videos/Bali_xdjq0y.mp4" type="video/mp4" />
+        <source src="/videos/Bg_banner.webm" type="video/webm" />
       </video>
 
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/20 z-10" />

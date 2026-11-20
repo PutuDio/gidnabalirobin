@@ -68,19 +68,19 @@
         "key": "ubud",
         "en": "Ubud",
         "ru": "Убуд",
-        "img": "/img/Rice terrace (Tegallalang).jpeg"
+        "img": "/img/Ubud.webp"
       },
       {
         "key": "karangasem",
         "en": "Karangasem",
         "ru": "Карангасем",
-        "img": "/img/Tirta Gangga Kings Pools.jpeg"
+        "img": "/img/Karangasem.webp"
       },
       {
         "key": "nusaPenida",
         "en": "Nusa Penida",
         "ru": "Нуса Пенида",
-        "img": "/img/Diamond beach.jpeg"
+        "img": "/img/Nusa Penida.webp"
       }
     ]
   },
@@ -115,7 +115,7 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Air terjun(Ulu Petanu).jpeg",
+            "src": "/img/Packages/ubud/Ulu Petanu.webp",
             "label": {
               "en": "Ulu Petanu Waterfall",
               "ru": "Водопад Улу Петану"
@@ -123,7 +123,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Rice terrace (Tegallalang).jpeg",
+            "src": "/img/Packages/ubud/Rice terrace (Tegallalang).webp",
             "label": {
               "en": "Rice Terrace Tegallalang",
               "ru": "Рисовые террасы Тегаллаланг"
@@ -131,15 +131,15 @@
           },
           {
             "type": "image",
-            "src": "/img/Pura(Holy water tample).jpeg",
+            "src": "/img/Packages/ubud/Holy water tample.webp",
             "label": {
               "en": "Holy Water Temple",
               "ru": "Храм Святой Воды"
             }
           },
           {
-            "type": "video",
-            "src": "/videos/Coffee_Plantation_yuimdt.mp4",
+            "type": "image",
+            "src": "/img/Packages/ubud/Coffee plantation.webp",
             "label": {
               "en": "Coffee Plantation",
               "ru": "Кофейная плантация"
@@ -183,7 +183,7 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Tirta Gangga.jpeg",
+            "src": "/img/Packages/karangasem/Tirtagangga.webp",
             "label": {
               "en": "Tirta Gangga(Water Place)",
               "ru": "Тирта Ганга (Водное место)"
@@ -191,7 +191,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Taman Ujung.jpeg",
+            "src": "/img/Packages/karangasem/Taman Ujung.webp",
             "label": {
               "en": "Ujung Park",
               "ru": "Парк Уджунг"
@@ -199,15 +199,15 @@
           },
           {
             "type": "image",
-            "src": "/img/Lempuyang.jpeg",
+            "src": "/img/Packages/karangasem/Lempuyang.webp",
             "label": {
               "en": "Lempuyang Temple",
               "ru": "Храм Лемпуянг"
             }
           },
           {
-            "type": "video",
-            "src": "/videos/Black_sand_beach_nlee1i.mp4",
+            "type": "image",
+            "src": "/img/Packages/karangasem/Black sand beach.webp",
             "label": {
               "en": "Black Sand Beach",
               "ru": "Пляж с черным песком"
@@ -250,16 +250,16 @@
         },
         "media": [
           {
-            "type": "video",
-            "src": "/videos/ATV_brmrnj.mp4",
+            "type": "image",
+            "src": "/img/Packages/activity/atv.webp",
             "label": {
               "en": "ATV Ride",
               "ru": "Квадроциклы "
             }
           },
           {
-            "type": "video",
-            "src": "/videos/Rafting_zbxqv9.mp4",
+            "type": "image",
+            "src": "/img/Packages/activity/rafting.webp",
             "label": {
               "en": "Rafting",
               "ru": "Рафтинг"
@@ -267,14 +267,8 @@
           }
         ],
         "highlights": {
-          "en": [
-            "ATV Ride",
-            "Rafting"
-          ],
-          "ru": [
-            "Квадроциклы (ATV)",
-            "Рафтинг"
-          ]
+          "en": ["ATV Ride", "Rafting"],
+          "ru": ["Квадроциклы (ATV)", "Рафтинг"]
         },
         "pricingOptions": [
           {
@@ -299,23 +293,23 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Vulcano Batur.jpeg",
+            "src": "/img/Packages/kintamani/Volcano Batur.webp",
             "label": {
               "en": "Volcano Batur",
               "ru": "Вулкан Батур"
             }
           },
           {
-            "type": "video",
-            "src": "/videos/Natural_Hot_spring_bayur_and_lake_batur_zq3mjd.mp4",
+            "type": "image",
+            "src": "/img/Packages/kintamani/Hot Spring.webp",
             "label": {
-              "en": "Natural Hot Spring Bayur & Lake Batur",
+              "en": "Natural Hot Spring Batur & Lake Batur",
               "ru": "Бухта с природными горячими источниками Баюр и озеро Батур"
             }
           },
           {
             "type": "image",
-            "src": "/img/Kanto Lampo Waterfall.jpeg",
+            "src": "/img/Packages/kintamani/Kanto Lampo Waterfall.webp",
             "label": {
               "en": "Kanto Lampo Waterfall",
               "ru": "Канто Лампо Водопад"
@@ -359,7 +353,7 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Tanah lot temple.jpeg",
+            "src": "/img/Packages/bedugul/Tanah lot temple.webp",
             "label": {
               "en": "Tanah Lot Temple",
               "ru": "Храм Танах Лот"
@@ -367,7 +361,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Jati luwih rice terrace.jpeg",
+            "src": "/img/Packages/bedugul/Jati luwih rice terrace.webp",
             "label": {
               "en": "Jatiluwih Rice Terrace",
               "ru": "Рисовая терраса Jatiluwih"
@@ -375,7 +369,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Pura Ulundanu.jpeg",
+            "src": "/img/Packages/bedugul/Pura Ulundanu.webp",
             "label": {
               "en": "Ulun Danu Temple",
               "ru": "Храм Улун Дану"
@@ -416,8 +410,8 @@
         },
         "media": [
           {
-            "type": "video",
-            "src": "/videos/Snorkling_with_Manta_rcccdi.mp4",
+            "type": "image",
+            "src": "/img/Packages/nusapenida-west/Snorkling.webp",
             "label": {
               "en": "Snorkeling with Manta",
               "ru": "Снорклинг с мантами"
@@ -425,7 +419,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Klingking beach.jpeg",
+            "src": "/img/Packages/nusapenida-west/Klingking beach.webp",
             "label": {
               "en": "Kelingking Beach",
               "ru": "Пляж Клингкинг"
@@ -433,7 +427,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Broken beach.jpeg",
+            "src": "/img/Packages/nusapenida-west/Broken beach.webp",
             "label": {
               "en": "Broken Beach",
               "ru": "Брокен Бич"
@@ -441,7 +435,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Anggel billabong beach2.jpeg",
+            "src": "/img/Packages/nusapenida-west/Anggel billabong beach2.webp",
             "label": {
               "en": "Angel Billabong Beach",
               "ru": "Пляж Энджел Биллабонг"
@@ -485,7 +479,7 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Diamond beach.jpeg",
+            "src": "/img/Packages/nusapenida-east/Diamond beach.webp",
             "label": {
               "en": "Diamond Beach",
               "ru": "Пляж Даймонд"
@@ -493,7 +487,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Atuh Beach.jpeg",
+            "src": "/img/Packages/nusapenida-east/Atuh Beach.webp",
             "label": {
               "en": "Atuh Beach",
               "ru": "Пляж Атух"
@@ -501,7 +495,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Tree House.jpeg",
+            "src": "/img/Packages/nusapenida-east/Tree House.webp",
             "label": {
               "en": "Tree House",
               "ru": "Дом на дереве"
@@ -509,16 +503,8 @@
           }
         ],
         "highlights": {
-          "en": [
-            "Diamond Beach",
-            "Atuh Beach",
-            "Tree House"
-          ],
-          "ru": [
-            "Пляж Даймонд",
-            "Пляж Атух",
-            "Дом на дереве"
-          ]
+          "en": ["Diamond Beach", "Atuh Beach", "Tree House"],
+          "ru": ["Пляж Даймонд", "Пляж Атух", "Дом на дереве"]
         },
         "pricingOptions": [
           {
@@ -543,7 +529,7 @@
         "media": [
           {
             "type": "image",
-            "src": "/img/Tegenungan Waterfall.jpeg",
+            "src": "/img/Packages/waterfall/Tegenungan Waterfall.webp",
             "label": {
               "en": "Tegenungan Waterfall",
               "ru": "Тегенунган Водопад"
@@ -551,7 +537,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Kanto Lampo Waterfall.jpeg",
+            "src": "/img/Packages/waterfall/Kanto Lampo Waterfall.webp",
             "label": {
               "en": "Kanto Lampo Waterfall",
               "ru": "Канто Лампо Водопад"
@@ -559,7 +545,7 @@
           },
           {
             "type": "image",
-            "src": "/img/Tukad Cepung Waterfall.jpeg",
+            "src": "/img/Packages/waterfall/Tukad Cepung Waterfall.webp",
             "label": {
               "en": "Tukad Cepung Waterfall",
               "ru": "Тукад Цепунг Водопад"
@@ -613,127 +599,127 @@
     },
     "images": [
       {
-        "img": "/img/Gallery/Gallery.jpeg",
+        "img": "/img/Gallery/Gallery.webp",
         "en": "Tirta Gangga(Water Place)",
         "ru": "Тирта Ганга(Водный Дворец)"
       },
       {
-        "img": "/img/Gallery/Gallery (1).jpeg",
+        "img": "/img/Gallery/Gallery (1).webp",
         "en": "Serangan Beach",
         "ru": "Пляж Серанган"
       },
       {
-        "img": "/img/Gallery/Gallery (2).jpeg",
+        "img": "/img/Gallery/Gallery (2).webp",
         "en": "Serangan Beach",
         "ru": "Пляж Серанган"
       },
       {
-        "img": "/img/Gallery/Gallery (3).jpeg",
+        "img": "/img/Gallery/Gallery (3).webp",
         "en": "Ulun Danu Temple",
         "ru": "Храм Улун Дану"
       },
       {
-        "img": "/img/Gallery/Gallery (4).jpeg",
+        "img": "/img/Gallery/Gallery (4).webp",
         "en": "Tirta Gangga(Water Place)",
         "ru": "Тирта Ганга(Водный Дворец)"
       },
       {
-        "img": "/img/Gallery/Gallery (5).jpeg",
+        "img": "/img/Gallery/Gallery (5).webp",
         "en": "Singapadu Village (Ubud)",
         "ru": "Деревня Сингападу (Убуд)"
       },
       {
-        "img": "/img/Gallery/Gallery (6).jpeg",
+        "img": "/img/Gallery/Gallery (6).webp",
         "en": "Rice Terrace Tegallalang",
         "ru": "Рисовые террасы Тегаллаланг"
       },
       {
-        "img": "/img/Gallery/Gallery (7).jpeg",
+        "img": "/img/Gallery/Gallery (7).webp",
         "en": "Tanah Lot Temple",
         "ru": "Храм Танах Лот"
       },
       {
-        "img": "/img/Gallery/Gallery (8).jpeg",
+        "img": "/img/Gallery/Gallery (8).webp",
         "en": "Rice Terrace Jatiluwih",
         "ru": "Рисовые террасы Джатилувих"
       },
       {
-        "img": "/img/Gallery/Gallery (9).jpeg",
+        "img": "/img/Gallery/Gallery (9).webp",
         "en": "Jimbaran",
         "ru": "Джимбаран"
       },
       {
-        "img": "/img/Gallery/Gallery (10).jpeg",
+        "img": "/img/Gallery/Gallery (10).webp",
         "en": "Volcano Batur (Kintamani)",
         "ru": "Вулкан Батур (Кинтамани)"
       },
       {
-        "img": "/img/Gallery/Gallery (11).jpeg",
+        "img": "/img/Gallery/Gallery (11).webp",
         "en": "Batuan Village (Ubud)",
         "ru": "Деревня Батуан (Убуд)"
       },
       {
-        "img": "/img/Gallery/Gallery (12).jpeg",
+        "img": "/img/Gallery/Gallery (12).webp",
         "en": "Coffee Plantation",
         "ru": "Кофейная Плантация"
       },
       {
-        "img": "/img/Gallery/Gallery (13).jpeg",
+        "img": "/img/Gallery/Gallery (13).webp",
         "en": "Coffee Plantation",
         "ru": "Кофейная Плантация"
       },
       {
-        "img": "/img/Gallery/Gallery (14).jpeg",
+        "img": "/img/Gallery/Gallery (14).webp",
         "en": "Volcano Batur",
         "ru": "Вулкан Батур"
       },
       {
-        "img": "/img/Gallery/Gallery (15).jpeg",
+        "img": "/img/Gallery/Gallery (15).webp",
         "en": "Tibumana Waterfall (Gianyar)",
         "ru": "Водопад Тибумана (Гианьяр)"
       },
       {
-        "img": "/img/Gallery/Gallery (16).jpeg",
+        "img": "/img/Gallery/Gallery (16).webp",
         "en": "Volcano Batur (Kintamani)",
         "ru": "Вулкан Батур (Кинтамани)"
       },
       {
-        "img": "/img/Gallery/Gallery (17).jpeg",
+        "img": "/img/Gallery/Gallery (17).webp",
         "en": "Volcano Batur (Kintamani)",
         "ru": "Вулкан Батур (Кинтамани)"
       },
       {
-        "img": "/img/Gallery/Gallery (18).jpeg",
+        "img": "/img/Gallery/Gallery (18).webp",
         "en": "Tirta Gangga(Water Place)",
         "ru": "Тирта Ганга(Водный Дворец)"
       },
       {
-        "img": "/img/Gallery/Gallery (19).jpeg",
+        "img": "/img/Gallery/Gallery (19).webp",
         "en": "Rice Terrace Tegallalang",
         "ru": "Рисовые террасы Тегаллаланг"
       },
       {
-        "img": "/img/Gallery/Gallery (20).jpeg",
+        "img": "/img/Gallery/Gallery (20).webp",
         "en": "Nusa Penida Port",
         "ru": "Порт Нуса Пенида"
       },
       {
-        "img": "/img/Gallery/Gallery (21).jpeg",
+        "img": "/img/Gallery/Gallery (21).webp",
         "en": "Ulun Danu Temple",
         "ru": "Храм Улун Дану"
       },
       {
-        "img": "/img/Gallery/Gallery (22).jpeg",
+        "img": "/img/Gallery/Gallery (22).webp",
         "en": "Lempuyang Temple",
         "ru": "Храм Лемпуянг"
       },
       {
-        "img": "/img/Gallery/Gallery (23).jpeg",
+        "img": "/img/Gallery/Gallery (23).webp",
         "en": "Nusa Penida — East",
         "ru": "Нуса Пенида — Восток"
       },
       {
-        "img": "/img/Gallery/Gallery (24).jpeg",
+        "img": "/img/Gallery/Gallery (24).webp",
         "en": "Coffee Plantation",
         "ru": "Кофейная Плантация"
       }
