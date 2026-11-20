@@ -26,3 +26,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# local backups (snapshot repo, jangan ikut deploy)
+/backups/
