@@ -499,3 +499,13 @@
   - Komponen `AvatarVisual` menampilkan badge inisial berlatar gelap elegan dengan teks aksen `primary` (#AEEA00). Ulasan awal dengan foto tamu asli (`/img/TsProfile/`) tetap menampilkan foto aslinya.
   - Form ulasan disederhanakan: pemilih avatar dihapus sehingga form lebih ringkas dan cepat diisi; preview inisial langsung muncul di sebelah input nama saat diketik.
 - Verifikasi build: `npx tsc --noEmit` dan `npm run build` berhasil 100%.
+
+## Checkpoint 2026-11-30 — Preview Testimonial Adaptif
+
+- `extractFirstSentence()` sekarang membuat preview berdasarkan makna dan panjang teks:
+  - Kalimat informatif (minimal 45 karakter dan 8 kata) tampil sendiri.
+  - Kalimat pendek digabung dengan kalimat berikutnya sampai cukup informatif, maksimal 3 kalimat.
+  - Preview dibatasi sekitar 160 karakter dan dipotong di batas kata dengan `...` bila perlu.
+  - Review lengkap tetap tidak berubah di modal `Read full review`.
+- Review lama di database tidak perlu diedit atau dimigrasikan; aturan baru diterapkan saat render.
+- `npm run build` berhasil.

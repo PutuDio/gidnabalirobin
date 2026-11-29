@@ -62,6 +62,7 @@ function extractFirstSentence(text: string): string {
   while ((match = sentenceEndPattern.exec(trimmed)) !== null) {
     const candidate = trimmed.slice(lastIndex, match.index + 1).trim();
     if (/\b(?:mr|mrs|ms|dr|st|etc|т\.д|т\.п|г)\.$/i.test(candidate)) {
+      lastIndex = match.index + match[0].length;
       continue;
     }
     sentences.push(candidate);
@@ -69,20 +70,29 @@ function extractFirstSentence(text: string): string {
   }
 
   if (lastIndex < trimmed.length) {
-    const rem = trimmed.slice(lastIndex).trim();
-    if (rem) sentences.push(rem);
+    const remainder = trimmed.slice(lastIndex).trim();
+    if (remainder) sentences.push(remainder);
+  }
+  if (sentences.length === 0) sentences.push(trimmed);
+
+  const first = sentences[0];
+  const firstWordCount = first.split(/\s+/).length;
+  const firstIsInformative = first.length >= 45 && firstWordCount >= 8;
+  let preview = first;
+
+  if (!firstIsInformative) {
+    for (const sentence of sentences.slice(1, 3)) {
+      const candidate = `${preview} ${sentence}`;
+      if (candidate.length > 160 && preview.length >= 45) break;
+      preview = candidate;
+      if (preview.length >= 45 && preview.split(/\s+/).length >= 8) break;
+    }
   }
 
-  if (sentences.length === 0) {
-    const firstLine = trimmed.split(/\r?\n/)[0].trim();
-    return firstLine.length > 140 ? firstLine.slice(0, 137).trim() + '...' : firstLine;
+  if (preview.length > 160) {
+    preview = preview.slice(0, 160).replace(/\s+\S*$/, '').trimEnd() + '...';
   }
-
-  let first = sentences[0];
-  if (first.length < 25 && sentences.length > 1) {
-    first = `${first} ${sentences[1]}`;
-  }
-  return first;
+  return preview;
 }
 
 function splitIntoParagraphs(text: string): string[] {
