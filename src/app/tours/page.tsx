@@ -8,7 +8,7 @@ export default function ToursPage() {
         className="py-16 md:py-24 bg-cover bg-center"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(1, 7, 54, 0.58), rgba(1, 7, 54, 0.58)), url('/img/TP_Banner.webp')",
+            "linear-gradient(rgba(1, 7, 54, 0.58), rgba(1, 7, 54, 0.58)), url('/img/TP_banner.webp')",
         }}
       >
         <div className="max-w-7xl mx-auto px-6">

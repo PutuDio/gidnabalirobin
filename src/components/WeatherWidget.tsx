@@ -73,8 +73,8 @@ export default function WeatherWidget() {
 
   return (
     <>
-      <div className="absolute top-24 right-4 z-30 md:right-8">
-        <button type="button" onClick={() => setDetailsOpen(true)} className="flex max-w-[calc(100vw-2rem)] items-center gap-2.5 rounded-full border border-white/15 bg-black/30 px-4 py-2.5 text-left text-sm text-white shadow-lg backdrop-blur-md transition hover:bg-black/45" aria-haspopup="dialog">
+      <div className="mb-4 inline-flex md:mb-0 md:absolute md:top-28 md:right-8 lg:right-12 z-30">
+        <button type="button" onClick={() => setDetailsOpen(true)} className="flex items-center gap-2.5 rounded-full border border-white/15 bg-black/35 px-4 py-2 text-left text-sm text-white shadow-lg backdrop-blur-md transition hover:bg-black/50" aria-haspopup="dialog">
           <Icon className="h-4 w-4 text-amber-300" aria-hidden="true" />
           <span className="font-semibold">{weather.temp}°C</span>
           <span className="text-white/50">·</span>

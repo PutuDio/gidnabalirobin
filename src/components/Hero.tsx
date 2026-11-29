@@ -3,6 +3,7 @@ import { useTranslation } from '../lib/i18n';
 import { Trophy, BadgeCheck, Headset } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
+import WeatherWidget from './WeatherWidget';
 
 export default function Hero() {
   const { t, whatsappNumber } = useTranslation('common');
@@ -27,11 +28,13 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-black/10 z-10" />
 
       <motion.div
-        className="relative z-20 flex flex-col items-start justify-center h-full text-left text-white px-6 md:px-12 lg:px-20 max-w-7xl w-full mx-auto"
+        className="relative z-20 flex flex-col items-start justify-center h-full text-left text-white px-6 md:px-12 lg:px-20 max-w-7xl w-full mx-auto pt-24 md:pt-0"
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
+
+        <WeatherWidget />
 
         {/* Headline comes from feature locale data. */}
         <motion.h1

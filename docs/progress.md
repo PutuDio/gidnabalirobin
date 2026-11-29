@@ -466,3 +466,16 @@
   - `src/lib/db/index.ts` sekarang menggunakan placeholder fallback yang aman pada saat Next.js mengumpulkan page data (`next build`).
   - API routes (`/api/booked-dates`, `/api/testimonials`, `/api/telegram-webhook`) diberi guard agar mengembalikan array kosong / 503 jika database belum dikonfigurasi saat build, mencegah build crash.
 - `npm run build` sukses.
+
+## Checkpoint 2026-11-29 — Perbaikan UI Mobile (Home, Kalender, Banner Tur)
+
+- **Home Weather Overlap**: Widget cuaca dipindahkan ke dalam `Hero.tsx` dengan layout responsif:
+  - Mobile (`< md`): Tampil sebagai badge rapi di atas judul (`h1`) dengan `pt-24`, mencegah tumpang tindih teks judul.
+  - Desktop (`>= md`): Melayang di kanan atas (`md:absolute md:top-28 md:right-8 lg:right-12`).
+- **Banner Tur Abu-Abu**: Penyebab bukan karena dibuat GPT atau diblokir browser, melainkan perbedaan huruf besar/kecil (*case-sensitive* Linux Vercel): file asli bernama `TP_banner.webp` (huruf kecil `b`), sedangkan kode memanggil `TP_Banner.webp` (huruf besar `B`), menghasilkan HTTP 404. Sudah diperbaiki menjadi `/img/TP_banner.webp` (HTTP 200).
+- **Kalender Mobile**:
+  - Mengatasi page blowout (sebelumnya melar hingga 3.810px karena default CSS grid min-width: auto pada child lebar).
+  - Ditambahkan `min-w-0`, `max-w-full`, dan `overflow-hidden` pada container grid.
+  - Ditambahkan penyesuaian sel hari pada mobile (60px) dan petunjuk geser (`↔ Swipe` / `↔ Листайте`).
+  - Lebar body mobile sekarang pas 390px tanpa geser horizontal yang merusak halaman.
+- `npm run build` dan verifikasi visual mobile/desktop sukses.
