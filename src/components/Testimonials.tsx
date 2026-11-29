@@ -17,19 +17,81 @@ type TestimonialItem = {
   full: { en: string[]; ru: string[] };
 };
 
-const avatarPresets = Array.from({ length: 10 }, (_, index) => ({
-  id: `avatar-${index + 1}`,
-  src: `/img/Avatar/avatar-${index + 1}.webp`,
-}));
-
-type ApprovedReview = { id: number; name: string; rating: number; message: string; language: 'en' | 'ru' };
-
-function AvatarVisual({ item, size = 56 }: { item: TestimonialItem; size?: number }) {
-  const preset = avatarPresets.find(avatar => avatar.id === item.avatarId);
-  if (preset) return <Image src={preset.src} alt={item.name} width={size} height={size} className="rounded-full object-cover border-2 border-border" />;
-  return <Image src={item.avatar} alt={item.name} width={size} height={size} className="rounded-full object-cover border-2 border-border" />;
+function getInitials(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(p => !['&', 'and', 'и', 'dan', '+'].includes(p.toLowerCase()));
+  if (parts.length === 0) return 'G';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
+function AvatarVisual({ item, size = 56 }: { item: TestimonialItem; size?: number }) {
+  if (item.avatar && item.avatar.startsWith('/img/TsProfile/')) {
+    return (
+      <Image
+        src={item.avatar}
+        alt={item.name}
+        width={size}
+        height={size}
+        className="rounded-full object-cover border-2 border-border shrink-0"
+        style={{ width: size, height: size }}
+      />
+    );
+  }
+
+  const initials = getInitials(item.name);
+  return (
+    <div
+      style={{ width: size, height: size }}
+      className="rounded-full bg-gray-900 text-primary font-bold flex items-center justify-center text-sm md:text-base border-2 border-primary/30 shrink-0 shadow-sm select-none"
+      aria-label={item.name}
+    >
+      {initials}
+    </div>
+  );
+}
+
+function extractFirstSentence(text: string): string {
+  const trimmed = text.trim();
+  if (!trimmed) return '';
+
+  const sentenceEndPattern = /([.!?])(?:\s+|$)/g;
+  let match: RegExpExecArray | null;
+  let lastIndex = 0;
+  const sentences: string[] = [];
+
+  while ((match = sentenceEndPattern.exec(trimmed)) !== null) {
+    const candidate = trimmed.slice(lastIndex, match.index + 1).trim();
+    if (/\b(?:mr|mrs|ms|dr|st|etc|т\.д|т\.п|г)\.$/i.test(candidate)) {
+      continue;
+    }
+    sentences.push(candidate);
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (lastIndex < trimmed.length) {
+    const rem = trimmed.slice(lastIndex).trim();
+    if (rem) sentences.push(rem);
+  }
+
+  if (sentences.length === 0) {
+    const firstLine = trimmed.split(/\r?\n/)[0].trim();
+    return firstLine.length > 140 ? firstLine.slice(0, 137).trim() + '...' : firstLine;
+  }
+
+  let first = sentences[0];
+  if (first.length < 25 && sentences.length > 1) {
+    first = `${first} ${sentences[1]}`;
+  }
+  return first;
+}
+
+function splitIntoParagraphs(text: string): string[] {
+  const parts = text.split(/\r?\n+/).map(p => p.trim()).filter(Boolean);
+  if (parts.length > 0) return parts;
+  return [text.trim()];
+}
+
+type ApprovedReview = { id: number; name: string; rating: number; message: string; language: 'en' | 'ru' };
 function StarRating({ count }: { count: number }) {
   return (
     <div className="flex gap-0.5">
@@ -141,24 +203,24 @@ function ReviewForm({ t, lang }: { t: (key: string) => string; lang: 'en' | 'ru'
   const [name, setName] = useState('');
   const [rating, setRating] = useState(0);
   const [message, setMessage] = useState('');
-  const [avatarId, setAvatarId] = useState('');
-  const [showAllAvatars, setShowAllAvatars] = useState(false);
   const [ratingError, setRatingError] = useState(false);
-  const [avatarError, setAvatarError] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState(false);
   const emojis = ['😡', '🙁', '😐', '🙂', '🤩'];
 
   const submit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!name.trim() || rating === 0 || !message.trim() || !avatarId) {
+    if (!name.trim() || rating === 0 || !message.trim()) {
       setRatingError(rating === 0);
-      setAvatarError(!avatarId);
       return;
     }
     setSubmitError(false);
     try {
-      const response = await fetch('/api/testimonials', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name.trim(), rating, message: message.trim(), language: lang }) });
+      const response = await fetch('/api/testimonials', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ name: name.trim(), rating, message: message.trim(), language: lang }),
+      });
       if (!response.ok) throw new Error('Review submission failed');
       setSubmitted(true);
     } catch {
@@ -171,26 +233,78 @@ function ReviewForm({ t, lang }: { t: (key: string) => string; lang: 'en' | 'ru'
       <h3 className="text-2xl font-bold mb-2">{t('testimonials.reviewForm.title')}</h3>
       <p className="review-form-muted text-sm mb-6">{t('testimonials.reviewForm.description')}</p>
       {submitted ? (
-        <div className="rounded-xl bg-primary/20 p-5" role="status"><Image src={avatarPresets.find(avatar => avatar.id === avatarId)?.src ?? avatarPresets[0].src} alt="" width={40} height={40} className="mr-3 inline-block rounded-full" />{t('testimonials.reviewForm.success')}</div>
+        <div className="rounded-xl bg-primary/20 p-5 flex items-center gap-3.5" role="status">
+          <div className="h-11 w-11 rounded-full bg-gray-900 text-primary font-bold flex items-center justify-center text-sm border-2 border-primary/30 shrink-0">
+            {getInitials(name)}
+          </div>
+          <p className="text-sm font-medium text-gray-900">{t('testimonials.reviewForm.success')}</p>
+        </div>
       ) : (
         <form onSubmit={submit} className="space-y-5">
-          <label className="block text-sm font-medium">{t('testimonials.reviewForm.name')}<input required value={name} onChange={event => setName(event.target.value)} className="review-form-input mt-2 w-full rounded-xl border border-border px-4 py-3" /></label>
-          <fieldset><legend className="text-sm font-medium mb-3">{t('testimonials.reviewForm.avatar')}</legend><div className="flex flex-wrap gap-3">{avatarPresets.slice(0, showAllAvatars ? avatarPresets.length : 2).map(avatar => <button key={avatar.id} type="button" aria-label={`${t('testimonials.reviewForm.avatar')} ${avatar.id}`} aria-pressed={avatarId === avatar.id} onClick={() => { setAvatarId(avatar.id); setAvatarError(false); }} className={`rounded-full border ${avatarId === avatar.id ? 'border-blue-600 ring-2 ring-blue-200' : 'border-border'}`}><Image src={avatar.src} alt="" width={48} height={48} className="rounded-full" /></button>)}</div><button type="button" onClick={() => setShowAllAvatars(value => !value)} className="mt-3 text-sm underline">{showAllAvatars ? t('testimonials.reviewForm.showFewer') : t('testimonials.reviewForm.showMore')}</button>{avatarError && <p className="mt-2 text-sm text-red-600" role="alert">{t('testimonials.reviewForm.avatarRequired')}</p>}</fieldset>
+          <label className="block text-sm font-medium">
+            {t('testimonials.reviewForm.name')}
+            <div className="mt-2 flex items-center gap-3">
+              <div
+                className="h-11 w-11 rounded-full bg-gray-900 text-primary font-bold flex items-center justify-center text-sm border-2 border-primary/30 shrink-0 select-none shadow-sm"
+                aria-hidden="true"
+              >
+                {getInitials(name)}
+              </div>
+              <input
+                required
+                value={name}
+                onChange={event => setName(event.target.value)}
+                placeholder={lang === 'ru' ? 'Ваше имя' : 'Your name'}
+                className="review-form-input flex-1 rounded-xl border border-border px-4 py-3"
+              />
+            </div>
+          </label>
+
           <fieldset>
             <legend className="text-sm font-medium mb-3">{t('testimonials.reviewForm.rating')}</legend>
             <div className="grid grid-cols-5 gap-1 sm:gap-2">
               {emojis.map((emoji, index) => {
                 const value = index + 1;
-                return <button key={emoji} type="button" aria-label={`${value} ${t('testimonials.reviewForm.stars')}`} aria-pressed={rating === value} onClick={() => { setRating(value); setRatingError(false); }} className={`flex flex-col items-center gap-1 rounded-xl p-2 transition-colors ${rating === value ? 'bg-blue-50' : 'text-blue-300 hover:bg-blue-50'}`}><span className={`flex h-11 w-11 items-center justify-center rounded-full text-2xl ${rating === value ? 'bg-blue-600' : 'bg-blue-50'}`}>{emoji}</span><span className={`text-[10px] font-medium sm:text-xs ${rating === value ? 'text-blue-700' : 'text-blue-300'}`}>{t(`testimonials.reviewForm.levels.${value}`)}</span></button>;
+                return (
+                  <button
+                    key={emoji}
+                    type="button"
+                    aria-label={`${value} ${t('testimonials.reviewForm.stars')}`}
+                    aria-pressed={rating === value}
+                    onClick={() => { setRating(value); setRatingError(false); }}
+                    className={`flex flex-col items-center gap-1 rounded-xl p-2 transition-colors ${rating === value ? 'bg-primary/20 ring-2 ring-primary' : 'text-gray-400 hover:bg-neutral'}`}
+                  >
+                    <span className={`flex h-11 w-11 items-center justify-center rounded-full text-2xl ${rating === value ? 'bg-primary/40' : 'bg-neutral'}`}>{emoji}</span>
+                    <span className={`text-[10px] font-medium sm:text-xs ${rating === value ? 'text-gray-900 font-bold' : 'text-gray-500'}`}>{t(`testimonials.reviewForm.levels.${value}`)}</span>
+                  </button>
+                );
               })}
             </div>
             {ratingError && <p className="mt-2 text-sm text-red-600" role="alert">{t('testimonials.reviewForm.ratingRequired')}</p>}
           </fieldset>
-          <label className="block text-sm font-medium">{t('testimonials.reviewForm.message')}
-            <textarea required value={message} onChange={event => setMessage(event.target.value)} rows={5} placeholder={t('testimonials.reviewForm.placeholder')} className="review-form-input mt-2 w-full resize-y rounded-xl border border-border px-4 py-3" />
+
+          <label className="block text-sm font-medium">
+            {t('testimonials.reviewForm.message')}
+            <textarea
+              required
+              value={message}
+              onChange={event => setMessage(event.target.value)}
+              rows={5}
+              placeholder={t('testimonials.reviewForm.placeholder')}
+              className="review-form-input mt-2 w-full resize-y rounded-xl border border-border px-4 py-3"
+            />
           </label>
+
           {submitError && <p className="text-sm text-red-600" role="alert">{t('testimonials.reviewForm.submitError')}</p>}
-          <button type="submit" disabled={!name.trim() || rating === 0 || !message.trim() || !avatarId} className="mx-auto flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-40"><Send size={16} />{t('testimonials.reviewForm.submit')}</button>
+
+          <button
+            type="submit"
+            disabled={!name.trim() || rating === 0 || !message.trim()}
+            className="mx-auto flex items-center gap-2 rounded-full bg-primary px-7 py-3 text-sm font-semibold text-gray-900 hover:bg-primary-hover transition disabled:cursor-not-allowed disabled:opacity-40 shadow-sm"
+          >
+            <Send size={16} />
+            {t('testimonials.reviewForm.submit')}
+          </button>
         </form>
       )}
     </div>
@@ -210,7 +324,20 @@ export default function Testimonials({ showForm = false }: { showForm?: boolean 
   useEffect(() => {
     fetch('/api/testimonials')
       .then(response => response.ok ? response.json() : Promise.reject(new Error('testimonials request failed')))
-      .then(data => setApprovedItems((data.testimonials as ApprovedReview[]).map(review => ({ id: `database-${review.id}`, name: review.name, avatar: '/img/Avatar/avatar-1.webp', avatarId: 'avatar-1', tour: { en: '', ru: '' }, rating: review.rating, quote: { en: review.message, ru: review.message }, full: { en: [review.message], ru: [review.message] } }))))
+      .then(data => setApprovedItems((data.testimonials as ApprovedReview[]).map(review => {
+        const quoteText = extractFirstSentence(review.message);
+        const fullParagraphs = splitIntoParagraphs(review.message);
+        return {
+          id: `database-${review.id}`,
+          name: review.name,
+          avatar: '',
+          avatarId: '',
+          tour: { en: '', ru: '' },
+          rating: review.rating,
+          quote: { en: quoteText, ru: quoteText },
+          full: { en: fullParagraphs, ru: fullParagraphs },
+        };
+      })))
       .catch(error => console.warn('Approved testimonials unavailable:', error));
   }, []);
   // Auto-advance
@@ -224,7 +351,11 @@ export default function Testimonials({ showForm = false }: { showForm?: boolean 
   const handleNext = () => setIndex(p => (p + 1) % items.length);
 
   const current = items[index];
-
+  const hasMore = Boolean(
+    current?.full?.[lang] && (
+      current.full[lang].length > 1 || current.full[lang][0]?.trim() !== current.quote[lang]?.trim()
+    )
+  );
   return (
     <>
       <section className="py-24 md:py-32 bg-white overflow-hidden" id="testimonials">
@@ -269,17 +400,19 @@ export default function Testimonials({ showForm = false }: { showForm?: boolean 
               </div>
 
               {/* Short quote */}
-              <p className="text-gray-900 text-lg md:text-2xl leading-relaxed mb-4 max-w-2xl" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+              <p className={`text-gray-900 text-lg md:text-2xl leading-relaxed max-w-2xl ${hasMore ? 'mb-4' : 'mb-8'}`} style={{ fontFamily: 'Cormorant Garamond, serif' }}>
                 {current.quote[lang]}
               </p>
 
               {/* Read more button */}
-              <button
-                onClick={() => setModalItem(current)}
-                className="text-muted hover:text-gray-900 text-sm underline underline-offset-4 transition mb-8"
-              >
-                {t('testimonials.readMore')} →
-              </button>
+              {hasMore && (
+                <button
+                  onClick={() => setModalItem(current)}
+                  className="text-muted hover:text-gray-900 text-sm underline underline-offset-4 transition mb-8 block"
+                >
+                  {t('testimonials.readMore')} →
+                </button>
+              )}
 
               {/* Avatar + name */}
               <div className="flex items-center gap-4">

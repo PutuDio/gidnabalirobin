@@ -479,3 +479,23 @@
   - Ditambahkan penyesuaian sel hari pada mobile (60px) dan petunjuk geser (`↔ Swipe` / `↔ Листайте`).
   - Lebar body mobile sekarang pas 390px tanpa geser horizontal yang merusak halaman.
 - `npm run build` dan verifikasi visual mobile/desktop sukses.
+
+## Checkpoint 2026-11-29 — Fitur Bot Telegram: Book + Ketik Catatan Interaktif
+
+- Menambahkan opsi **"✍️ Book + Ketik Catatan"** dan **"✍️ Ubah Catatan"** pada callback kalender interaktif (`/cal`).
+- Menggunakan Telegram `force_reply: true` dengan placeholder ramah pengguna (`Contoh: Cekin Canggu jam 12`).
+- Saat admin membalas prompt tersebut di chat Telegram, bot otomatis menyimpan status `booked` dengan catatan yang diketik oleh admin, lalu mengirim konfirmasi.
+- Build `npm run build` sukses 100%.
+
+## Checkpoint 2026-11-30 — Penyempurnaan Testimonial (Kalimat Depan & Avatar Inisial)
+
+- **Kutipan Kartu Depan vs Modal Penuh**:
+  - Ulasan dari database sekarang diekstrak kalimat pertamanya via `extractFirstSentence()` untuk kutipan di kartu depan (`quote`), menjaga ukuran kartu ringkas dan rapi.
+  - Teks ulasan lengkap disimpan di `full` (dipisah paragraf via `splitIntoParagraphs()`), dan hanya ditampilkan saat tombol `Read full review →` ditekan untuk membuka modal.
+  - Tombol `Read full review →` hanya muncul jika ulasan memiliki kelanjutan teks/paragraf.
+- **Avatar Inisial Huruf (e.g. Putu Dio -> PD)**:
+  - Menggantikan pilihan kartun avatar 2D yang kaku dan rawan salah gender/berubah otomatis ke avatar-1.
+  - Fungsi `getInitials(name)` menghasilkan inisial dinamis (misal "Putu Dio" -> "PD", "Maria" -> "MA", "Екатерина Качеткова" -> "ЕК").
+  - Komponen `AvatarVisual` menampilkan badge inisial berlatar gelap elegan dengan teks aksen `primary` (#AEEA00). Ulasan awal dengan foto tamu asli (`/img/TsProfile/`) tetap menampilkan foto aslinya.
+  - Form ulasan disederhanakan: pemilih avatar dihapus sehingga form lebih ringkas dan cepat diisi; preview inisial langsung muncul di sebelah input nama saat diketik.
+- Verifikasi build: `npx tsc --noEmit` dan `npm run build` berhasil 100%.

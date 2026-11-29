@@ -6,7 +6,7 @@ export const runtime = 'nodejs';
 
 const maxBookRangeDays = 366;
 
-type TelegramMessage = { chat?: { id?: number | string }; text?: string };
+type TelegramMessage = { chat?: { id?: number | string }; text?: string; reply_to_message?: { text?: string } };
 type TelegramCallback = { id?: string; data?: string; message?: { chat?: { id?: number | string }; message_id?: number } };
 type TelegramUpdate = { message?: TelegramMessage; callback_query?: TelegramCallback };
 
@@ -183,6 +183,7 @@ async function handleCalendarCallback(token: string, adminChatId: string, callba
           reply_markup: {
             inline_keyboard: [
               [{ text: '🟢 Batalkan Booking (UNBOOK)', callback_data: `cal:unbook:${dateStr}` }],
+              [{ text: '✍️ Ubah Catatan', callback_data: `cal:prompt:${dateStr}` }],
               [{ text: '🔙 Kembali ke Kalender', callback_data: `cal:nav:${navBack}` }]
             ]
           }
@@ -197,7 +198,8 @@ async function handleCalendarCallback(token: string, adminChatId: string, callba
           parse_mode: 'Markdown',
           reply_markup: {
             inline_keyboard: [
-              [{ text: '🔴 Tandai BOOKED Langsung', callback_data: `cal:book:${dateStr}` }],
+              [{ text: '⚡ Book Cepat (Instan)', callback_data: `cal:book:${dateStr}` }],
+              [{ text: '✍️ Book + Ketik Catatan', callback_data: `cal:prompt:${dateStr}` }],
               [{ text: '🔙 Kembali ke Kalender', callback_data: `cal:nav:${navBack}` }]
             ]
           }
@@ -207,6 +209,22 @@ async function handleCalendarCallback(token: string, adminChatId: string, callba
     if (callback.id) await telegramRequest(token, 'answerCallbackQuery', { callback_query_id: callback.id });
     return;
   }
+  if (data.startsWith('cal:prompt:')) {
+    const dateStr = data.replace('cal:prompt:', '');
+    if (callback.id) await telegramRequest(token, 'answerCallbackQuery', { callback_query_id: callback.id });
+    await telegramRequest(token, 'sendMessage', {
+      chat_id: adminChatId,
+      text: `✍️ *Catatan Booking:* \`${dateStr}\`\n\nSilakan ketik catatan Anda untuk tanggal ini (misal: nama tamu, jam cek-in, nama tur):`,
+      parse_mode: 'Markdown',
+      reply_markup: {
+        force_reply: true,
+        selective: true,
+        input_field_placeholder: 'Contoh: Cekin Canggu jam 12'
+      }
+    });
+    return;
+  }
+
 
   if (data.startsWith('cal:book:')) {
     const dateStr = data.replace('cal:book:', '');
@@ -286,6 +304,24 @@ export async function POST(request: Request) {
   const message = update.message;
   const chatId = message?.chat?.id;
   if (chatId === undefined || String(chatId) !== adminChatId || !message?.text) return Response.json({ ok: true });
+  const rawText = message.text.trim();
+  const replyToText = message.reply_to_message?.text ?? '';
+  const promptMatch = /Catatan Booking:\s*`?(\d{4}-\d{2}-\d{2})`?/.exec(replyToText);
+
+  if (promptMatch && !rawText.startsWith('/') && !['📅 Jadwal Bulan Ini', '🗓️ Kalender', 'ℹ️ Bantuan'].includes(rawText)) {
+    const targetDate = promptMatch[1];
+    const note = rawText || 'Booked';
+    await db.delete(bookedDates).where(eq(bookedDates.date, targetDate));
+    await db.insert(bookedDates).values({ date: targetDate, status: 'booked', note });
+    await telegramRequest(token, 'sendMessage', {
+      chat_id: adminChatId,
+      text: `✅ *Tanggal Berhasil Ditandai BOOKED!*\n📅 *Tanggal:* \`${targetDate}\`\n📝 *Catatan:* ${note}`,
+      parse_mode: 'Markdown',
+      reply_markup: defaultReplyKeyboard
+    });
+    return Response.json({ ok: true });
+  }
+
 
   const { command, args } = parseCommand(message.text);
   let reply = '';
