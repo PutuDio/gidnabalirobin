@@ -459,3 +459,10 @@
   - **Status Rinci**: Perintah `/status` atau tombol jadwal menampilkan daftar rapi tanggal beserta nama tamu & tour yang dipesan.
 - `npm run build` sukses (13/13 routes).
 - Tidak ada deploy, push GitHub, perubahan Vercel, atau webhook production.
+
+## Checkpoint 2026-11-29 — Build-Time Guard Database URL
+
+- Mengatasi error build Vercel `DATABASE_URL is not configured`:
+  - `src/lib/db/index.ts` sekarang menggunakan placeholder fallback yang aman pada saat Next.js mengumpulkan page data (`next build`).
+  - API routes (`/api/booked-dates`, `/api/testimonials`, `/api/telegram-webhook`) diberi guard agar mengembalikan array kosong / 503 jika database belum dikonfigurasi saat build, mencegah build crash.
+- `npm run build` sukses.

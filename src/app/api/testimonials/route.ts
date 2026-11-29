@@ -3,6 +3,7 @@ import { db } from '../../../lib/db';
 import { testimonials } from '../../../lib/db/schema';
 
 export async function GET() {
+  if (!process.env.DATABASE_URL) return Response.json({ testimonials: [] });
   const rows = await db.select({ id: testimonials.id, name: testimonials.name, country: testimonials.country, rating: testimonials.rating, message: testimonials.message, language: testimonials.language })
     .from(testimonials)
     .where(eq(testimonials.status, 'approved'))
@@ -18,6 +19,7 @@ export async function POST(request: Request) {
     return Response.json({ error: 'Invalid JSON' }, { status: 400 });
   }
 
+  if (!process.env.DATABASE_URL) return Response.json({ error: 'Database is not configured' }, { status: 503 });
   if (!body || typeof body !== 'object') return Response.json({ error: 'Invalid review' }, { status: 400 });
   const { name, message, rating, language } = body as Record<string, unknown>;
   if (typeof name !== 'string' || name.trim().length < 1 || name.trim().length > 100) {

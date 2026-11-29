@@ -263,7 +263,7 @@ export async function POST(request: Request) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const adminChatId = process.env.TELEGRAM_ADMIN_CHAT_ID;
   const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET;
-  if (!token || !adminChatId || !webhookSecret) return Response.json({ error: 'Telegram is not configured' }, { status: 503 });
+  if (!token || !adminChatId || !webhookSecret || !process.env.DATABASE_URL) return Response.json({ error: 'Database or Telegram is not configured' }, { status: 503 });
   if (request.headers.get('x-telegram-bot-api-secret-token') !== webhookSecret) return Response.json({ error: 'Unauthorized' }, { status: 401 });
 
   let update: TelegramUpdate;

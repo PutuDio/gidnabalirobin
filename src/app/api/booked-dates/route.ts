@@ -3,6 +3,7 @@ import { db } from '../../../lib/db';
 import { bookedDates } from '../../../lib/db/schema';
 
 export async function GET(request: Request) {
+  if (!process.env.DATABASE_URL) return Response.json({ dates: [] });
   const { searchParams } = new URL(request.url);
   const from = searchParams.get('from');
   const to = searchParams.get('to');
