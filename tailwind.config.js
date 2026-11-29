@@ -1,28 +1,32 @@
 /**
- * Tailwind CSS configuration
- * Generates a premium, modern aesthetic with navy, light gray, gold, and tropical green tones.
+ * Tailwind design tokens for Bali Rus Tour.
  */
 module.exports = {
   content: [
-    "./src/**/*.{js,ts,jsx,tsx}",
-    "./app/**/*.{js,ts,jsx,tsx}",
-    "./pages/**/*.{js,ts,jsx,tsx}"
+    './src/**/*.{js,ts,jsx,tsx}',
+    './app/**/*.{js,ts,jsx,tsx}',
+    './pages/**/*.{js,ts,jsx,tsx}',
   ],
   theme: {
     extend: {
       colors: {
-        primary: "#0A1F44", // navy
-        secondary: "#F2F2F0", // light gray
-        accent: "#D4AF37", // gold accent
-        tropical: "#2E8B57" // tropical green
+        primary: '#AEEA00',
+        'primary-hover': '#D7F57A',
+        'primary-tint': '#F3FBD0',
+        ink: '#000000',
+        muted: '#6B6B6B',
+        border: '#D9D9D9',
+        surface: '#FFFFFF',
+        neutral: '#F5F5F5',
+        error: '#D92D20',
       },
       borderRadius: {
-        xl: "1.5rem" // large rounded corners
+        xl: '1.5rem',
       },
       boxShadow: {
-        soft: "0 4px 12px rgba(0,0,0,0.1)" // subtle shadow
-      }
-    }
+        soft: '0 4px 12px rgba(0,0,0,0.08)',
+      },
+    },
   },
-  plugins: [require("@tailwindcss/forms")]
+  plugins: [require('@tailwindcss/forms')],
 };

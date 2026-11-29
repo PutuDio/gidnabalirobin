@@ -1,0 +1,618 @@
+{
+  "tourPackages": {
+    "title": {
+      "en": "Tour Packages",
+      "ru": "Наши Туры"
+    },
+    "subtitle": {
+      "en": "Handpicked experiences across Bali's finest destinations",
+      "ru": "Лучшие маршруты по самым красивым местам Бали"
+    },
+    "viewDetails": {
+      "en": "View Details",
+      "ru": "Подробнее"
+    },
+    "bookNow": {
+      "en": "Book Now",
+      "ru": "Забронировать"
+    },
+    "startFrom": {
+      "en": "Starting from",
+      "ru": "Цена от"
+    },
+    "bookingMessage": {
+      "en": "Hi Gidna Bali Robin,\nI would like to book a tour with the following details:\n\n📋 BOOKING DETAILS\n• Name: [Your Name]\n• Tour Package: {{package}}\n• Date: [Tour Date]\n• Participants: [Number] Pax\n• Pickup Location / Hotel: [Hotel Name / Area]\n\n✨ CUSTOMIZATION & NOTES\n• Custom Itinerary: [Leave blank if you stick to the default package, or write your custom destinations here]\n• Special Request: [Any specific needs, e.g., baby car seat, dietary restrictions]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ хочу забронировать тур со следующими данными:\n\n📋 ДЕТАЛИ БРОНИРОВАНИЯ\n• Имя: [Ваше имя]\n• Тур: {{package}}\n• Дата: [Дата тура]\n• Участники: [Количество] чел.\n• Место посадки / Отель: [Название отеля / район]\n\n✨ ПОЖЕЛАНИЯ И ПРИМЕЧАНИЯ\n• Индивидуальный маршрут: [Оставьте пустым, если вас устраивает стандартный пакет, или напишите свои пожелания]\n• Особые пожелания: [Например: детское кресло, диетические ограничения]\n\nСпасибо!"
+    },
+    "items": [
+      {
+        "id": "ubud-tour",
+        "title": {
+          "en": "Ubud Tour",
+          "ru": "Тур в Убуд"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/ubud/Rice terrace (Tegallalang).webp",
+            "label": {
+              "en": "Rice Terrace Tegallalang",
+              "ru": "Рисовые террасы Тегаллаланг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/ubud/Holy water tample.webp",
+            "label": {
+              "en": "Holy Water Temple",
+              "ru": "Храм Святой Воды"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/ubud/Ulu Petanu.webp",
+            "label": {
+              "en": "Ulu Petanu Waterfall",
+              "ru": "Водопад Улу Петану"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/ubud/Coffee plantation.webp",
+            "label": {
+              "en": "Coffee Plantation",
+              "ru": "Кофейная плантация"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Rice Terrace Tegallalang",
+            "Holy Water Temple",
+            "Ulu Petanu Waterfall",
+            "Coffee Plantation"
+          ],
+          "ru": [
+            "Рисовые террасы Тегаллаланг",
+            "Храм Святой Воды",
+            "Водопад Улу Петану",
+            "Кофейная плантация"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "karangasem-tour",
+        "title": {
+          "en": "Karangasem Tour",
+          "ru": "Экскурсия по Карангасему"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/karangasem/Black sand beach.webp",
+            "label": {
+              "en": "Black Sand Beach",
+              "ru": "Пляж с черным песком"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/karangasem/Taman Ujung.webp",
+            "label": {
+              "en": "Ujung Park",
+              "ru": "Парк Уджунг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/karangasem/Tirtagangga.webp",
+            "label": {
+              "en": "Tirta Gangga(Water Place)",
+              "ru": "Тирта Ганга (Водное место)"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/karangasem/Lempuyang.webp",
+            "label": {
+              "en": "Lempuyang Temple",
+              "ru": "Храм Лемпуянг"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Black Sand Beach",
+            "Ujung Park",
+            "Tirta Gangga(Water Place)",
+            "Lempuyang Temple"
+          ],
+          "ru": [
+            "Пляж с черным песком",
+            "Парк Уджунг",
+            "Тирта Ганга (Водное место)",
+            "Храм Лемпуянг"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 125,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "activity-tour",
+        "title": {
+          "en": "Activity Tour",
+          "ru": "Активный тур"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/activity/atv.webp",
+            "label": {
+              "en": "ATV Ride",
+              "ru": "Квадроциклы "
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/activity/rafting.webp",
+            "label": {
+              "en": "Rafting",
+              "ru": "Рафтинг"
+            }
+          }
+        ],
+        "highlights": {
+          "en": ["ATV Ride", "Rafting"],
+          "ru": ["Квадроциклы (ATV)", "Рафтинг"]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kintamani-tour",
+        "title": {
+          "en": "Kintamani Tour",
+          "ru": "Тур Кинтамани"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/kintamani/Volcano Batur.webp",
+            "label": {
+              "en": "Volcano Batur",
+              "ru": "Вулкан Батур"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/kintamani/Hot Spring.webp",
+            "label": {
+              "en": "Natural Hot Spring Batur & Lake Batur",
+              "ru": "Бухта с природными горячими источниками Баюр и озеро Батур"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/kintamani/Kanto Lampo Waterfall.webp",
+            "label": {
+              "en": "Kanto Lampo Waterfall",
+              "ru": "Канто Лампо Водопад"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Volcano Batur",
+            "Lake Batur",
+            "Hot Spring Batur",
+            "Kanto Lampo Waterfall"
+          ],
+          "ru": [
+            "Вулкан Батур",
+            "Озеро Батур",
+            "Горячие источники Батур",
+            "Канто Лампо Водопад"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 90,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bedugul-tour",
+        "title": {
+          "en": "Bedugul Tour",
+          "ru": "Экскурсия по Бедугулу"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/bedugul/Tanah lot temple.webp",
+            "label": {
+              "en": "Tanah Lot Temple",
+              "ru": "Храм Танах Лот"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/bedugul/Jati luwih rice terrace.webp",
+            "label": {
+              "en": "Jatiluwih Rice Terrace",
+              "ru": "Рисовая терраса Jatiluwih"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/bedugul/Pura Ulundanu.webp",
+            "label": {
+              "en": "Ulun Danu Temple",
+              "ru": "Храм Улун Дану"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Tanah Lot Temple",
+            "Jatiluwih Rice Terrace",
+            "Ulun Danu Temple"
+          ],
+          "ru": [
+            "Храм Танах Лот",
+            "Рисовая терраса Jatiluwih",
+            "Храм Улун Дану"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 110,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 Persons",
+              "ru": "Макс 6 чел"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nusa-penida-west",
+        "title": {
+          "en": "Nusa Penida — West",
+          "ru": "Нуса Пенида — Запад"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-west/Snorkling.webp",
+            "label": {
+              "en": "Snorkeling with Manta",
+              "ru": "Снорклинг с мантами"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-west/Klingking beach.webp",
+            "label": {
+              "en": "Kelingking Beach",
+              "ru": "Пляж Клингкинг"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-west/Broken beach.webp",
+            "label": {
+              "en": "Broken Beach",
+              "ru": "Брокен Бич"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-west/Anggel billabong beach2.webp",
+            "label": {
+              "en": "Angel Billabong Beach",
+              "ru": "Пляж Энджел Биллабонг"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Snorkeling",
+            "Kelingking Beach",
+            "Broken Beach",
+            "Angel Billabong Beach"
+          ],
+          "ru": [
+            "Снорклинг",
+            "Пляж Клингкинг",
+            "Брокен Бич",
+            "Пляж Энджел Биллабонг"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 80,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nusa-penida-east",
+        "title": {
+          "en": "Nusa Penida — East",
+          "ru": "Нуса Пенида — Восток"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-east/Diamond beach.webp",
+            "label": {
+              "en": "Diamond Beach",
+              "ru": "Пляж Даймонд"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-east/Atuh Beach.webp",
+            "label": {
+              "en": "Atuh Beach",
+              "ru": "Пляж Атух"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/nusapenida-east/Tree House.webp",
+            "label": {
+              "en": "Tree House",
+              "ru": "Дом на дереве"
+            }
+          }
+        ],
+        "highlights": {
+          "en": ["Diamond Beach", "Atuh Beach", "Tree House"],
+          "ru": ["Пляж Даймонд", "Пляж Атух", "Дом на дереве"]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 80,
+            "label": {
+              "en": "Per Person",
+              "ru": "За человека"
+            },
+            "note": {
+              "en": "Min 2 Persons · All Include",
+              "ru": "Мин 2 чел · Все включено"
+            }
+          }
+        ]
+      },
+      {
+        "id": "waterfall-tour",
+        "title": {
+          "en": "Waterfall Tour",
+          "ru": "Тур к Водопадам"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/waterfall/Tegenungan Waterfall.webp",
+            "label": {
+              "en": "Tegenungan Waterfall",
+              "ru": "Тегенунган Водопад"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/waterfall/Kanto Lampo Waterfall.webp",
+            "label": {
+              "en": "Kanto Lampo Waterfall",
+              "ru": "Канто Лампо Водопад"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/waterfall/Tukad Cepung Waterfall.webp",
+            "label": {
+              "en": "Tukad Cepung Waterfall",
+              "ru": "Тукад Цепунг Водопад"
+            }
+          }
+        ],
+        "highlights": {
+          "en": [
+            "Tegenungan Waterfall",
+            "Kanto Lampo Waterfall",
+            "Tukad Cepung Waterfall"
+          ],
+          "ru": [
+            "Тегенунган Водопад",
+            "Канто Лампо Водопад",
+            "Тукад Цепунг Водопад"
+          ]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 75,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 persons",
+              "ru": "Макс 6 чел."
+            }
+          }
+        ]
+      },
+      {
+        "id": "animal-tour",
+        "title": {
+          "en": "Animal Tour",
+          "ru": "Экскурсия с животными"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/animal/birdpark.webp",
+            "label": {
+              "en": "Bird Park",
+              "ru": "Птичий парк"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/animal/reptilepark.webp",
+            "label": {
+              "en": "Reptile Park",
+              "ru": "Парк рептилий"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/animal/balizoo.webp",
+            "label": {
+              "en": "Bali Zoo",
+              "ru": "Зоопарк Бали"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/animal/monkeyforest.webp",
+            "label": {
+              "en": "Monkey Forest",
+              "ru": "Лес обезьян"
+            }
+          }
+        ],
+        "highlights": {
+          "en": ["Bird Park and Reptile Park", "Bali Zoo", "Monkey Forest"],
+          "ru": ["Парк птиц и рептилий", "Зоопарк Бали", "Лес обезьян"]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 65,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 persons",
+              "ru": "Макс 6 чел."
+            }
+          }
+        ]
+      },
+      {
+        "id": "balisafari-tour",
+        "title": {
+          "en": "Bali Safari Tour",
+          "ru": "Экскурсия Бали Сафари"
+        },
+        "media": [
+          {
+            "type": "image",
+            "src": "/img/Packages/balisafari/balisafari.webp",
+            "label": {
+              "en": "Bali Safari",
+              "ru": "Бали Сафари"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/balisafari/balisafari1.webp",
+            "label": {
+              "en": "Bali Safari",
+              "ru": "Бали Сафари"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/balisafari/balisafari2.webp",
+            "label": {
+              "en": "Bali Safari",
+              "ru": "Бали Сафари"
+            }
+          },
+          {
+            "type": "image",
+            "src": "/img/Packages/balisafari/balisafari3.webp",
+            "label": {
+              "en": "Bali Safari",
+              "ru": "Бали Сафари"
+            }
+          }
+        ],
+        "highlights": {
+          "en": ["Bali Safari"],
+          "ru": ["Бали Сафари"]
+        },
+        "pricingOptions": [
+          {
+            "priceUSD": 60,
+            "label": {
+              "en": "Per Car",
+              "ru": "За машину"
+            },
+            "note": {
+              "en": "Max 6 persons",
+              "ru": "Макс 6 чел."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

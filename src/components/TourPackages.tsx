@@ -1,7 +1,9 @@
 'use client';
 import Image from 'next/image';
+import Link from 'next/link';
 import { useTranslation } from '../lib/i18n';
 import { motion, AnimatePresence } from 'framer-motion';
+import ScrollReveal from './ScrollReveal';
 import { useCurrency } from '../lib/currency';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { ChevronLeft, ChevronRight, ArrowRight, Car, User } from 'lucide-react';
@@ -81,10 +83,6 @@ function MediaSlider({ media, lang, isHovered }: {
         </div>
       )}
 
-      {/* Location label */}
-      <div className={`absolute bottom-1 left-0 right-0 px-4 py-3 bg-gradient-to-t from-black/70 to-transparent transition-all duration-300 ${isHovered ? 'opacity-100' : 'opacity-0'}`}>
-        <p className="text-white text-xs font-medium">📍 {current.label[lang]}</p>
-      </div>
 
       {/* Prev/Next */}
       {media.length > 1 && isHovered && (
@@ -124,20 +122,20 @@ function PriceRow({ option, currency, lang, formatPrice }: {
   const isPerson = label.toLowerCase().includes('person') || label.toLowerCase().includes('человека');
 
   return (
-    <div className="flex items-center justify-between py-2.5 px-3 rounded-xl bg-gray-50 border border-gray-100">
+    <div className="flex items-center justify-between py-2.5 px-3 rounded-xl border border-[#b8c3c2]" style={{ backgroundColor: '#FFFFFF' }}>
       {/* Kiri: ikon + label + note */}
       <div className="flex items-center gap-2 min-w-0">
         <div className={`flex-shrink-0 w-7 h-7 rounded-lg flex items-center justify-center ${isPerson ? 'bg-blue-50 text-blue-500' : 'bg-primary/8 text-primary'}`}>
           {isPerson ? <User size={13} /> : <Car size={13} />}
         </div>
         <div className="min-w-0">
-          <p className="text-[11px] font-semibold text-gray-700 leading-tight">{label}</p>
-          <p className="text-[10px] text-gray-400 leading-tight truncate">{note}</p>
+          <p className="text-[11px] font-semibold text-black leading-tight">{label}</p>
+          <p className="text-[10px] text-black leading-tight truncate">{note}</p>
         </div>
       </div>
 
       {/* Kanan: harga */}
-      <p className="text-base font-bold text-primary flex-shrink-0 ml-2" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+      <p className="text-base font-bold text-black flex-shrink-0 ml-2" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
         {formatPrice(option.priceUSD, currency)}
       </p>
     </div>
@@ -150,8 +148,8 @@ const cardVariants = {
   exit:     { opacity: 0, y: 20, transition: { duration: 0.3 } },
 };
 
-export default function TourPackages() {
-  const { t, getHighlights, tourItems, whatsappNumber, i18n } = useTranslation();
+export default function TourPackages({ limit, featuredIds }: { limit?: number; featuredIds?: string[] }) {
+  const { t, tourItems, whatsappNumber, i18n } = useTranslation();
   const { currency, rubRate, rateUpdatedAt } = useCurrency();
   const lang = i18n.language as 'en' | 'ru';
   const [hoveredId, setHoveredId] = useState<string | null>(null);
@@ -165,19 +163,16 @@ export default function TourPackages() {
   };
 
   return (
-    <section className="py-24 bg-white" id="tour-packages">
+    <section className="py-24 md:py-32 bg-neutral" id="tour-packages">
       <div className="max-w-7xl mx-auto px-6">
-        <motion.div className="mb-14"
-          initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 20 }} viewport={{ once: false, amount: 0.3 }}
-          transition={{ duration: 0.6 }}>
+        <ScrollReveal className="mb-14">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <h2 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight"
-              style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+            <h2 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight tracking-tight"
+              style={{ fontFamily: 'Outfit, sans-serif' }}>
               {t('tourPackages.title')}
             </h2>
-            <div className="text-right">
-              <p className="text-gray-400 text-sm max-w-xs md:text-right">{t('tourPackages.subtitle')}</p>
+            <div className="text-left md:text-right">
+              <p className="text-muted text-sm max-w-xs md:text-right leading-relaxed">{t('tourPackages.subtitle')}</p>
               {/* Info kurs live — hanya tampil saat mode RUB */}
               {currency === 'RUB' && rateUpdatedAt && (
                 <p className="text-[11px] text-primary/70 mt-1">
@@ -187,27 +182,21 @@ export default function TourPackages() {
               )}
             </div>
           </div>
-        </motion.div>
+        </ScrollReveal>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {tourItems.map((pkg, idx) => {
-            const title          = t(`tourPackages.items.${idx}.title`);
-            const highlights     = getHighlights(pkg.id);
+          {(featuredIds ? tourItems.filter(item => featuredIds.includes(item.id)) : limit ? tourItems.slice(0, limit) : tourItems).map((pkg, idx) => {
+            const itemIndex      = tourItems.indexOf(pkg);
+            const title          = t(`tourPackages.items.${itemIndex}.title`);
             const media          = (pkg as any).media as MediaItem[];
             const pricingOptions = ((pkg as any).pricingOptions ?? []) as PricingOption[];
             const isHovered      = hoveredId === pkg.id;
 
             return (
-              <motion.div
-                key={pkg.id}
-                custom={idx}
-                variants={cardVariants}
-                initial="hidden"
-                whileInView="visible"
-                exit="exit"
-                viewport={{ once: false, amount: 0.15 }}
-                className="group relative bg-white rounded-3xl overflow-hidden border border-gray-100 flex flex-col"
-                style={{ boxShadow: isHovered ? '0 20px 60px rgba(0,0,0,0.12)' : '0 2px 12px rgba(0,0,0,0.05)' }}
+              <ScrollReveal key={pkg.id} delay={(idx % 3) * 0.08} className="h-full">
+                <motion.div
+                  className="group relative rounded-2xl overflow-hidden border border-[#b8c3c2] flex flex-col transition-shadow text-black h-full"
+                style={{ backgroundColor: '#D3DAD9', boxShadow: isHovered ? '0 20px 60px rgba(0,0,0,0.12)' : '0 2px 12px rgba(0,0,0,0.05)' }}
                 animate={isHovered ? { y: -6 } : { y: 0 }}
                 onHoverStart={() => setHoveredId(pkg.id)}
                 onHoverEnd={() => setHoveredId(null)}
@@ -221,24 +210,18 @@ export default function TourPackages() {
 
                 {/* Content */}
                 <div className="p-5 flex flex-col flex-1">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+                  <Link href={`/tours/${pkg.id}`} className="text-xl font-bold text-black mb-3 hover:text-black">
                     {title}
-                  </h3>
+                  </Link>
 
-                  {/* Highlights chips */}
-                  <div className="flex flex-wrap gap-1.5 mb-4 flex-1">
-                    {highlights.map((item, i) => (
-                      <span key={i} className="inline-flex items-center gap-1 px-2.5 py-1 bg-gray-50 text-gray-600 text-xs rounded-full border border-gray-100">
-                        <span className="text-primary text-[10px]">✓</span>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
+                  <Link href={`/tours/${pkg.id}`} className="mb-4 inline-flex w-full items-center justify-center gap-2 rounded-full border border-black/30 px-4 py-2.5 text-sm font-semibold text-black hover:bg-black/10 transition-colors" style={{ backgroundColor: '#FFFFFF' }}>
+                    {t('tourPackages.viewDetails')} <ArrowRight size={14} />
+                  </Link>
 
                   {/* ── Pricing options ── */}
                   {pricingOptions.length > 0 && (
-                    <div className="mt-auto pt-4 border-t border-gray-50 space-y-2">
-                      <p className="text-[10px] text-gray-400 uppercase tracking-wider mb-1">
+                    <div className="mt-auto pt-4 border-t border-border space-y-2">
+                      <p className="text-[10px] text-black uppercase tracking-wider mb-1">
                         {t('tourPackages.startFrom')}
                       </p>
                       {pricingOptions.map((opt, oi) => (
@@ -255,7 +238,7 @@ export default function TourPackages() {
                       <a
                         href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(t('tourPackages.bookingMessage', { package: title }))}`}
                         target="_blank" rel="noopener noreferrer"
-                        className="mt-2 flex items-center justify-center gap-2 w-full py-2.5 bg-primary text-white text-sm font-semibold rounded-full hover:bg-primary/90 transition-all"
+                        className="mt-2 flex items-center justify-center gap-2 w-full py-2.5 bg-primary text-black text-sm font-semibold rounded-full hover:bg-primary-hover transition-all"
                       >
                         {t('tourPackages.bookNow')} <ArrowRight size={14} />
                       </a>
@@ -264,24 +247,25 @@ export default function TourPackages() {
 
                   {/* Fallback: kalau tidak ada pricingOptions */}
                   {pricingOptions.length === 0 && (
-                    <div className="flex items-center justify-between pt-4 border-t border-gray-50 mt-auto">
+                    <div className="flex items-center justify-between pt-4 border-t border-border mt-auto">
                       <div>
-                        <p className="text-[10px] text-gray-400 uppercase tracking-wider mb-0.5">{t('tourPackages.startFrom')}</p>
-                        <p className="text-2xl font-bold text-primary" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+                        <p className="text-[10px] text-black uppercase tracking-wider mb-0.5">{t('tourPackages.startFrom')}</p>
+                        <p className="text-2xl font-bold text-black" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
                           {formatPrice((pkg as any).priceUSD ?? 0, currency)}
                         </p>
                       </div>
                       <a
                         href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(t('tourPackages.bookingMessage', { package: title }))}`}
                         target="_blank" rel="noopener noreferrer"
-                        className="flex items-center gap-2 px-5 py-2.5 bg-primary text-white text-sm font-semibold rounded-full hover:bg-primary/90 transition-all"
+                        className="flex items-center gap-2 px-5 py-2.5 bg-primary text-black text-sm font-semibold rounded-full hover:bg-primary/90 transition-all"
                       >
                         {t('tourPackages.bookNow')} <ArrowRight size={14} />
                       </a>
                     </div>
                   )}
                 </div>
-              </motion.div>
+                </motion.div>
+              </ScrollReveal>
             );
           })}
         </div>

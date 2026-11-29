@@ -1,0 +1,312 @@
+{
+  "testimonials": {
+    "title": {
+      "en": "What Our Guests Say",
+      "ru": "Отзывы Наших Гостей"
+    },
+    "readMore": {
+      "en": "Read full review",
+      "ru": "Читать полностью"
+    },
+    "close": {
+      "en": "Close",
+      "ru": "Закрыть"
+    },
+    "tourLabel": {
+      "en": "Tour",
+      "ru": "Тур"
+    },
+    "reviewForm": {
+      "title": {
+        "en": "Share your experience",
+        "ru": "Поделитесь впечатлениями"
+      },
+      "description": {
+        "en": "Tell us how your Bali experience felt.",
+        "ru": "Расскажите о своих впечатлениях от Бали."
+      },
+      "name": {
+        "en": "Your name",
+        "ru": "Ваше имя"
+      },
+      "avatar": {
+        "en": "Choose an avatar",
+        "ru": "Выберите аватар"
+      },
+      "showMore": {
+        "en": "More avatars",
+        "ru": "Другие аватары"
+      },
+      "showFewer": {
+        "en": "Fewer avatars",
+        "ru": "Скрыть аватары"
+      },
+      "avatarRequired": {
+        "en": "Please choose an avatar.",
+        "ru": "Пожалуйста, выберите аватар."
+      },
+      "rating": {
+        "en": "How was your experience?",
+        "ru": "Как прошёл ваш отдых?"
+      },
+      "stars": {
+        "en": "rating",
+        "ru": "оценка"
+      },
+      "levels": {
+        "1": {
+          "en": "Terrible",
+          "ru": "Ужасно"
+        },
+        "2": {
+          "en": "Bad",
+          "ru": "Плохо"
+        },
+        "3": {
+          "en": "Okay",
+          "ru": "Нормально"
+        },
+        "4": {
+          "en": "Good",
+          "ru": "Хорошо"
+        },
+        "5": {
+          "en": "Great",
+          "ru": "Отлично"
+        }
+      },
+      "ratingRequired": {
+        "en": "Please choose a rating.",
+        "ru": "Пожалуйста, выберите оценку."
+      },
+      "message": {
+        "en": "Your review",
+        "ru": "Ваш отзыв"
+      },
+      "placeholder": {
+        "en": "Share feedback...",
+        "ru": "Поделитесь впечатлениями..."
+      },
+      "submit": {
+        "en": "Submit review",
+        "ru": "Отправить отзыв"
+      },
+      "success": {
+        "en": "Thank you. Your review was submitted for approval.",
+        "ru": "Спасибо. Ваш отзыв отправлен на модерацию."
+      },
+      "submitError": {
+        "en": "Could not submit review. Please try again.",
+        "ru": "Не удалось отправить отзыв. Попробуйте ещё раз."
+      }
+    },
+    "items": [
+      {
+        "name": "Екатерина Качеткова",
+        "avatar": "/img/TsProfile/profile 1.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Now we have a friend and helper in Bali. The day was a 5+!",
+          "ru": "Теперь и на Бали у нас есть друг и помощник. День прошёл на 5+!"
+        },
+        "full": {
+          "en": [
+            "Thank you to our guide for the wonderful experience and the fantastic tour. My husband and I were met at the hotel, and we headed to the beautiful island of Nusa Penida. We didn't have to worry about lines or other details — the guide took care of everything for us.",
+            "Beautiful photos and locations, a delicious lunch, and a ton of memories. The day was a 5+. Now we have a friend and helper in Bali, too. Thank you."
+          ],
+          "ru": [
+            "Благодарю нашего гида за восторг и прекрасную экскурсию. Нас с мужем встретили в отеле и мы поехали на прекрасный остров Нуса Пенида. Не думали про очереди и прочие мелочи, за нас всё сделал гид.",
+            "Прекрасные фотографии и локации, вкусный обед и куча впечатлений. День прошёл на 5+. Теперь и на Бали у нас есть друг и помощник. Благодарим."
+          ]
+        }
+      },
+      {
+        "name": "Maria",
+        "avatar": "/img/TsProfile/profile 3.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "He manages to fit the unfittable into our itinerary — temple, rice fields, zipline, all in one day!",
+          "ru": "Не знаю как, но он умудряется впихнуть «невпихиваемое» в нашу программу — всё в один день!"
+        },
+        "full": {
+          "en": [
+            "I believe that 50% of the impressions from a trip abroad depend on a well-crafted program. In Bali, that was handled by our extraordinary guide Robin — a Balinese man who speaks Russian fluently, is well-educated, and deeply passionate about Russian culture.",
+            "Incredibly warm and client-focused. He somehow manages to fit the unfittable into our itinerary! In one day we visited a unique temple, rice fields, did a zipline over them, visited the filming location of Julia Roberts, a bird park and a monkey forest.",
+            "And everything was perfectly connected. If you ever go there, I'll share his contact with you."
+          ],
+          "ru": [
+            "Я считаю, что 50 процентов впечатлений от поездки в другую страну зависит от грамотно составленной программы. За это на Бали у нас отвечает необыкновенный гид.",
+            "Робин — балиец, прекрасно говорит по-русски, образованный, увлеченный русской культурой. Невероятно душевный и клиентоориентированный.",
+            "Не знаю как, но он умудряется впихнуть «невпихиваемое» в нашу программу! В один день мы можем увидеть уникальный храм, рисовые поля и прокатиться на Зиплайне над ними, посетить место, где снималась Джулия Робертс, парк птиц и лес обезьян. Причем вся эта «разнородность» чудесно бьется друг с другом, и крайне важно: все по пути. Если вдруг соберетесь в эти края, с ревностью, но контакт дам."
+          ]
+        }
+      },
+      {
+        "name": "Александр Федоров & Олег Грищенков",
+        "avatar": "/img/TsProfile/profile 2.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin turned out to be not just a guide, but a caring friend who helped us organize our days comfortably.",
+          "ru": "Робин оказался не просто гидом, а отзывчивым другом, который помог нам с комфортом организовать дни."
+        },
+        "full": {
+          "en": [
+            "We want to express our immense gratitude to our guide Robin for the amazing sightseeing tours around Bali! We saw Uluwatu Temple, rice terraces, Tegenungan Waterfall and many other attractions.",
+            "Robin is a true professional. He knows the history and culture of the island perfectly and speaks Russian fluently. The route was planned perfectly — we saw the main sights while avoiding tourist crowds. He told us about every location in the most interesting way and answered all our questions. Being with him was incredibly comfortable and safe.",
+            "Robin always helped us take beautiful photos. The car was clean with working AC. Robin turned out to be not just a guide, but a caring friend who helped us organize our days comfortably, adapted to our pace and even suggested where to buy the best local souvenirs. If you're going to Bali and want to fall in love with this island — we highly recommend Robin!"
+          ],
+          "ru": [
+            "Хотим выразить огромную благодарность нашему гиду Робину за потрясающие обзорные экскурсии по Бали! Мы увидели храм Улувату, рисовые террасы, водопад Тегенунган и многие другие достопримечательности.",
+            "Робин — настоящий профессионал своего дела. Он отлично знает историю, культуру острова, прекрасно владеет русским языком. Маршрут был составлен идеально: мы увидели главные достопримечательности, но при этом избежали толп туристов. Особенно хочется отметить, что Робин очень интересно рассказывал обо всех локациях и отвечал на любые наши вопросы. С ним было невероятно комфортно и безопасно.",
+            "Робин всегда помогал нам делать красивые фотографии. Машина чистая, с исправным кондиционером. Робин оказался не просто гидом, а отзывчивым другом, который помог нам с комфортом организовать дни, подстраивался под наш темп и даже подсказал, где купить лучшие местные сувениры. Если вы собираетесь на Бали и хотите влюбиться в этот остров, очень рекомендуем Робина!"
+          ]
+        }
+      },
+      {
+        "name": "Yulia",
+        "avatar": "/img/TsProfile/profile 9.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin even organized photo sessions at every stop. I sincerely recommend him as the best guide!",
+          "ru": "Робин ещё и фотосессии устраивал на всех остановках. Искренне рекомендую его как лучшего гида!"
+        },
+        "full": {
+          "en": [
+            "Our guide in Bali was Robin. The trips were organized in the best possible way. All our wishes and preferences were taken into account. Beautiful locations. Robin also organized photo sessions at every stop.",
+            "Along the way there were interesting conversations — we learned a lot of new things about life in Indonesia. I sincerely recommend Robin as the best guide! We have the most pleasant impressions from the excursions!"
+          ],
+          "ru": [
+            "Нашим гидом на Бали был Робин. Поездки были организованы лучшим образом. Учтены все наши желания и предпочтения. Красивые локации. Робин еще и фотосессии устраивал на всех остановках.",
+            "По дороге интересная беседа — много нового узнали о жизни в Индонезии. Искренне рекомендую Робина как лучшего гида! У нас остались самые приятные впечатления от экскурсий!"
+          ]
+        }
+      },
+      {
+        "name": "Kira Harina",
+        "avatar": "/img/TsProfile/profile 10.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Thanks to him, we took some amazing photos, had a great lunch, and had a fantastic time on the trip without a single stress. The day was absolutely perfect!",
+          "ru": "Благодаря ему мы сделали шикарные фотографии, отлично пообедали и получили максимум удовольствия от поездки без малейшего стресса. День прошел просто на пять с плюсом!"
+        },
+        "full": {
+          "en": [
+            "I want to say a huge thank you to our guide for the flood of wonderful emotions and the perfectly planned tour. In the morning, my husband and I were picked up right from the hotel, and we set off on a stunning itinerary, visiting the majestic Pura Uluwatu Temple and the magnificent Garuda Wisnu Kencana Cultural Park. We also stopped at the beautiful beaches of Melasti and Geger, where the views are simply breathtaking.",
+            "We didn't have to worry about tickets, lines, or any other logistical hassles at all, since the guide took care of absolutely everything.",
+            "I'd especially like to highlight his thoughtfulness and professionalism. Uluwatu is home to some rather cheeky, mischievous monkeys, but our guide confidently led us through all the tricky spots, constantly advising us on how to behave, and literally protected us from these tailed thieves.",
+            "Thanks to him, we took some fantastic photos, had a great lunch, and got the most out of the trip without a shred of stress. The day was simply a five-star experience! We're so glad that we now have a reliable friend and wonderful helper in Bali. Thank you so much, Robin. See you again soon!"
+          ],
+          "ru": [
+            "Хочу сказать огромное спасибо нашему гиду за море восторженных эмоций и идеально спланированную экскурсию. Утром нас с мужем забрали прямо от отеля, и мы отправились по потрясающему маршруту, посетив величественный храм Пура Улувату и грандиозный парк культуры Гаруда Вишну Кенчана. Кроме того, мы заехали на красивейшие пляжи Меласти и Гегер, где виды просто захватывают дух.",
+            "Мы вообще не думали про билеты, очереди и прочую организационную суету, так как гид абсолютно все взял на себя.",
+            "Отдельно хочется подчеркнуть его заботу и профессионализм. В Улувату обитают довольно наглые обезьяны-хулиганки, но наш сопровождающий уверенно провел нас через все сложные места, постоянно подсказывал, как себя вести, и буквально охранял нас от этих хвостатых воришек.",
+            "Благодаря ему мы сделали шикарные фотографии, отлично пообедали и получили максимум удовольствия от поездки без малейшего стресса. День прошел просто на пять с плюсом! Очень рады, что теперь на Бали у нас есть надежный друг и замечательный помощник. Сердечно благодарим, Робин. До новых встреч!"
+          ]
+        }
+      },
+      {
+        "name": "DINA, ALIYA & ELYA",
+        "avatar": "/img/TsProfile/profile 4.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "You took care of all our requests and even our whims—thanks to you, we felt calm and safe in every situation. Thanks to you, Bali became an even warmer, more carefree, and more memorable experience for us",
+          "ru": "Ты выполнял все наши просьбы и даже капризы — благодаря тебе мы чувствовали себя спокойно и безопасно в любой ситуации. Благодаря тебе Бали стал для нас ещё более тёплым, лёгким и запоминающимся"
+        },
+        "full": {
+          "en": [
+            "We want to thank you from the bottom of our hearts 🤍 You're truly a wonderful person! Thank you for being with us all these days, helping us and guiding us on all our excursions, and for taking us on every single one of our planned routes without fail.",
+            "You fulfilled all our requests and even our whims 😅 — thanks to you, we felt calm and safe in every situation. A special thank you for the comfortable rides — you drove us so much, always carefully and with care 🙏",
+            "Thanks to you, Bali became even warmer, easier, and more memorable for us. We wish you good health, great tourists, and nothing but success in your work! Thank you for everything ✨ Sincerely, Dina, Aliya, Elia 🤍"
+          ],
+          "ru": [
+            "Хотим от всей души поблагодарить тебя 🤍 Ты действительно прекрасный человек! Спасибо за то, что ты был с нами все эти дни, помогал и сопровождал нас на всех экскурсиях, а также выполнял все наши запланированные маршруты без исключения.",
+            "Ты выполнял все наши просьбы и даже капризы 😅 — благодаря тебе мы чувствовали себя спокойно и безопасно в любой ситуации. Отдельное спасибо за комфортные поездки — ты столько нас возил, всегда аккуратно и с заботой 🙏",
+            "Благодаря тебе Бали стал для нас ещё более тёплым, лёгким и запоминающимся. Желаем тебе здоровья, хороших туристов и только успехов в работе! Спасибо за всё ✨ С уважением, Дина, Алия, Эля 🤍"
+          ]
+        }
+      },
+      {
+        "name": "Olga",
+        "avatar": "/img/TsProfile/profile 6.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Private tours with Robin are top-notch. Everything is as comfortable as possible, really interesting, and just awesome!",
+          "ru": "Индивидуальные экскурсии с Робином — это самый высший уровень. Всё проходит максимально комфортно, очень интересно и просто супер!"
+        },
+        "full": {
+          "en": [
+            "Check out this absolutely amazing place — Ujung Park — it's so beautiful! My guide, Robin, took me here for a private tour. I highly recommend it: if you ever visit Bali, be sure to contact him.",
+            "Everything was so comfortable, and the tour was incredible and fascinating. It was truly amazing — I really recommend it!"
+          ],
+          "ru": [
+            "Посмотрите на это потрясающее место — парк Уджунг — он просто великолепен! Мой гид Робин провел меня по нему в рамках индивидуальной экскурсии. Очень рекомендую: если вы когда-нибудь окажетесь на Бали, обязательно свяжитесь с ним.",
+            "Все прошло очень комфортно, а экскурсия была просто невероятной и увлекательной. Это было действительно потрясающе — я настоятельно рекомендую!"
+          ]
+        }
+      },
+      {
+        "name": "Екатерина",
+        "avatar": "/img/TsProfile/profile 8.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Thanks to Robin, our long-awaited trip went incredibly smoothly. Everything went very quickly, easily, and as comfortably as possible!",
+          "ru": "Благодаря Робину наше долгожданное путешествие прошло невероятно гладко. Всё было очень быстро, легко и максимально комфортно!"
+        },
+        "full": {
+          "en": [
+            "We'd like to thank Robin for all the amazing experiences 🙏 Every time we visit our favorite island, we're greeted by the coolest guide!",
+            "He always makes us feel at ease, with his sense of humor and that incredible Balinese energy. We wholeheartedly recommend Robin to everyone!!!"
+          ],
+          "ru": [
+            "Хотим поблагодарить Робина за массу новых впечатлений 🙏 Каждый раз, приезжая на наш любимый остров, нас встречает самый крутой гид!",
+            "Всегда комфортно, с его чувством юмора и этой невероятной балийской энергетикой. Искренне рекомендуем Робина всем!!!"
+          ]
+        }
+      },
+      {
+        "name": "Anastasya",
+        "avatar": "/img/TsProfile/profile 5.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin is an amazing and the absolute best guide, who is truly in love with his island. Traveling with him is so comfortable and easy, it feels as if we’ve known each other for a long time!",
+          "ru": "Робин — потрясающий и самый лучший гид, искренне влюбленный в свой остров. С ним очень комфортно и легко путешествовать, словно мы знакомы уже давно!"
+        },
+        "full": {
+          "en": [
+            "A wonderful, amazing, and the absolute best guide, truly in love with his island. We have been to Bali twice, and both times we explored the island with Robin. It was incredibly fun and exciting.",
+            "Robin is a wonderful person, very pleasant to talk to, and traveling with him is so comfortable and easy, it feels as if we've known each other for a long time. Thank you for our unforgettable emotions and warm welcome. We will definitely come back. Bali is forever in my heart!"
+          ],
+          "ru": [
+            "Замечательный, потрясающий, самый лучший гид, влюбленный в свой остров. Были на Бали 2 раза и оба раза изучали остров с Робином. Это было необыкновенно весело и увлекательно.",
+            "Робин чудесный человек, приятный в общении, с ним очень комфортно и легко путешествовать, словно мы знакомы уже давно. Спасибо за наши незабываемые эмоции и теплый прием. Обязательно еще вернемся. Бали навсегда в моем сердце!"
+          ]
+        }
+      },
+      {
+        "name": "Natalia",
+        "avatar": "/img/TsProfile/profile 7.jpeg",
+        "rating": 5,
+        "quote": {
+          "en": "Robin, thank you and thank life for our meeting and for traveling through Bali with you! You're an amazing guide",
+          "ru": "Робин, благодарю и благодарю судьбу за нашу встречу и за путешествие по Бали с тобой! Ты потрясающий гид"
+        },
+        "full": {
+          "en": [
+            "Ooooh! Robin the guide is a story in and of himself — a very interesting, informative, engaging, and fun part of my trip to Bali. We were a group of six girls. We were introduced to him once we arrived. And we hit it off IMMEDIATELY.",
+            "Robin speaks Russian fluently. He really enjoys guiding travelers through his home country. Every tour has that special touch that makes traveling with him unforgettable.",
+            "When I was planning the trip, I researched lesser-known tourist spots. I saved all of this, and once we were there, Robin and I put together an itinerary for our stay, taking our wishes into account. Robin is responsive to our wishes and suggests authentic places himself.",
+            "We managed to see a lot, attend festivals, watch sunrises and sunsets, swim in the ocean, and sample local cuisine in chic restaurants with views of Bali's diverse landscapes. He surrounded us with care and attention. We felt safe and experienced immense joy and peace of mind while being with Robin.",
+            "We were in Bali in the fall of 2019, and I still keep in touch with him via messaging apps. And it's so nice and heartwarming. Traveling with Robin means kind, exciting memories that will last a lifetime."
+          ],
+          "ru": [
+            "Оооо! Гид Робин — это целая история сама по себе — очень интересная, познавательная, увлекательная и веселая часть моей поездки на Бали. Нас было шесть девушек. С ним нас познакомили сразу по приезду. И мы СРАЗУ же нашли общий язык.",
+            "Робин свободно говорит по-русски. Ему действительно нравится знакомить путешественников со своей родной страной. Каждая экскурсия с ним отличается особым шармом, благодаря которому путешествие с ним становится незабываемым.",
+            "Когда я планировала поездку, я искала малоизвестные туристические места. Я сохранила всю эту информацию, и как только мы оказались на месте, мы с Робином составили маршрут нашего пребывания, учитывая наши пожелания. Робин внимательно относится к нашим пожеланиям и сам предлагает аутентичные места.",
+            "Нам удалось увидеть многое: побывать на фестивалях, полюбоваться восходами и закатами, поплавать в океане и попробовать блюда местной кухни в шикарных ресторанах с видом на разнообразные пейзажи Бали. Он окружал нас заботой и вниманием. Мы чувствовали себя в безопасности и испытывали огромную радость и душевное спокойствие, находясь рядом с Робином.",
+            "Мы были на Бали осенью 2019 года, и я до сих пор поддерживаю с ним связь через мессенджеры. И это так приятно и трогательно. Путешествие с Робином — это добрые, яркие воспоминания, которые останутся на всю жизнь."
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -4,11 +4,12 @@ import { createContext, useContext, useState, useEffect, ReactNode } from 'react
 export type Currency = 'RUB' | 'USD';
 
 interface CurrencyContextProps {
-  currency:       Currency;
+  currency: Currency;
+  setCurrency: (currency: Currency) => void;
   toggleCurrency: () => void;
-  rubRate:        number;          // kurs USD→RUB live, fallback 92
-  rateLoading:    boolean;
-  rateUpdatedAt:  string | null;   // waktu update terakhir, e.g. "2025-05-26"
+  rubRate: number;
+  rateLoading: boolean;
+  rateUpdatedAt: string | null;
 }
 
 const CurrencyContext = createContext<CurrencyContextProps | undefined>(undefined);
@@ -70,7 +71,7 @@ export const CurrencyProvider = ({ children }: { children: ReactNode }) => {
   const toggleCurrency = () => setCurrency(prev => prev === 'USD' ? 'RUB' : 'USD');
 
   return (
-    <CurrencyContext.Provider value={{ currency, toggleCurrency, rubRate, rateLoading, rateUpdatedAt }}>
+    <CurrencyContext.Provider value={{ currency, setCurrency, toggleCurrency, rubRate, rateLoading, rateUpdatedAt }}>
       {children}
     </CurrencyContext.Provider>
   );

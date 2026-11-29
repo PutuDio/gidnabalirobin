@@ -1,0 +1,1 @@
+ALTER TABLE "booked_dates" ADD CONSTRAINT "booked_dates_status_check" CHECK ("booked_dates"."status" in ('booked', 'blocked', 'available'));

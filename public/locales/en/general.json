@@ -1,0 +1,85 @@
+{
+  "brand": "Gidna Bali Robin",
+  "whatsappNumber": "6281338033002",
+  "telegramUsername": "robiin27",
+  "nav": {
+    "home": {
+      "en": "Home",
+      "ru": "Главная"
+    },
+    "tourPackages": {
+      "en": "Tour Packages",
+      "ru": "Турпакеты"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "ru": "Галерея"
+    },
+    "calendar": {
+      "en": "Calendar",
+      "ru": "Календарь"
+    },
+    "about": {
+      "en": "About Me",
+      "ru": "О себе"
+    },
+    "testimonials": {
+      "en": "Testimonials",
+      "ru": "Отзывы"
+    },
+    "contact": {
+      "en": "Contact",
+      "ru": "Контакты"
+    },
+    "preferences": {
+      "en": "Preferences",
+      "ru": "Настройки"
+    },
+    "language": {
+      "en": "Language",
+      "ru": "Язык"
+    },
+    "english": {
+      "en": "English",
+      "ru": "English"
+    },
+    "russian": {
+      "en": "Russian",
+      "ru": "Русский"
+    },
+    "currency": {
+      "en": "Currency",
+      "ru": "Валюта"
+    },
+    "usd": {
+      "en": "USD · Dollar",
+      "ru": "USD · Доллар"
+    },
+    "rub": {
+      "en": "RUB · Ruble",
+      "ru": "RUB · Рубль"
+    },
+    "bookTour": {
+      "en": "Book Tour",
+      "ru": "Заказать тур"
+    }
+  },
+  "footer": {
+    "description": {
+      "en": "Premium tailored itineraries, luxury airport transfers, and authentic cultural tours led by experienced Russian-speaking guides.",
+      "ru": "Индивидуальные маршруты премиум-класса, трансферы и культурные туры с опытными русскоговорящими гидами."
+    },
+    "socialDesc": {
+      "en": "Follow our journeys and get daily updates from the Island of Gods.",
+      "ru": "Следите за нашими путешествиями и получайте обновления с Острова Богов."
+    },
+    "social": {
+      "en": "Follow Me On",
+      "ru": "Подписывайтесь на меня"
+    },
+    "allRights": {
+      "en": "All rights reserved.",
+      "ru": "Все права защищены."
+    }
+  }
+}

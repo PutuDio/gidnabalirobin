@@ -1,0 +1,484 @@
+{
+  "tourDetails": {
+    "ubud": {
+      "about": {
+        "en": "Discover the cultural heart of Bali in Ubud. Enjoy terraced rice fields, a sacred water temple, a hidden waterfall and a local coffee plantation at a relaxed pace. The route can be adapted to your interests and schedule.",
+        "ru": "Откройте для себя культурное сердце Бали — Убуд. Рисовые террасы, храм священной воды, скрытый водопад и кофейная плантация — всё в комфортном темпе. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Rice Terrace Tegallalang",
+          "description": {
+            "en": "Iconic, beautifully layered green rice terraces. Perfect for a relaxed walk and photos.",
+            "ru": "Знаменитые зелёные рисовые террасы. Отличное место для неспешной прогулки и фотографий."
+          }
+        },
+        {
+          "name": "Holy Water Temple",
+          "description": {
+            "en": "A temple built around holy springs where Balinese Hindus perform purification rituals. Visitors can watch or join in, dressed respectfully.",
+            "ru": "Храм у священных источников, где балийские индуисты совершают ритуал очищения. Можно наблюдать или принять участие, соблюдая дресс-код."
+          }
+        },
+        {
+          "name": "Ulu Petanu Waterfall",
+          "description": {
+            "en": "A hidden waterfall in the Gianyar countryside, quiet and away from the crowds.",
+            "ru": "Скрытый водопад среди природы Гианьяра — тихое место вдали от толп туристов."
+          }
+        },
+        {
+          "name": "Coffee Plantation",
+          "description": {
+            "en": "See how Balinese coffee is made and taste local coffees and teas surrounded by the plantation.",
+            "ru": "Узнайте, как делают балийский кофе, и попробуйте местные сорта кофе и чая среди плантации."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": ["Entrance tickets", "Meals and personal expenses"],
+        "ru": ["Входные билеты", "Питание и личные расходы"]
+      }
+    },
+    "karangasem": {
+      "about": {
+        "en": "Visit the calm eastern side of Bali, rich in royal history: a black sand beach, water palaces and the famous Gates of Heaven temple. The route can be adapted to your interests and schedule.",
+        "ru": "Посетите спокойный восток Бали с богатой королевской историей: пляж с чёрным песком, водные дворцы и знаменитый храм с воротами Врата Небес. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Black Sand Beach",
+          "description": {
+            "en": "A volcanic black sand beach with a calm atmosphere and dramatic sea views.",
+            "ru": "Пляж с чёрным вулканическим песком, тихой атмосферой и эффектным видом на море."
+          }
+        },
+        {
+          "name": "Ujung Park",
+          "description": {
+            "en": "The former royal water palace of Karangasem, with pools, pavilions and bridges set against the sea and hills.",
+            "ru": "Бывший королевский водный дворец Карангасема с прудами, павильонами и мостиками на фоне моря и холмов."
+          }
+        },
+        {
+          "name": "Tirta Gangga (Water Place)",
+          "description": {
+            "en": "A former royal water garden with fish ponds, statues and stepping stones across the water.",
+            "ru": "Бывший королевский водный сад с прудами с рыбками, скульптурами и каменными дорожками прямо по воде."
+          }
+        },
+        {
+          "name": "Lempuyang Temple",
+          "description": {
+            "en": "A mountainside temple with the iconic Gates of Heaven that frame Mount Agung on clear days. Be ready for queues and stairs, and dress respectfully.",
+            "ru": "Храм на склоне горы Лемпуянг со знаменитыми воротами Врата Небес, которые в ясную погоду обрамляют вулкан Агунг. Будьте готовы к очередям и лестницам, одевайтесь скромно."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": [
+          "Entrance tickets and Lempuyang queue fees",
+          "Meals and personal expenses"
+        ],
+        "ru": [
+          "Входные билеты и сборы за очередь в Лемпуянге",
+          "Питание и личные расходы"
+        ]
+      }
+    },
+    "activity": {
+      "about": {
+        "en": "An adventure package for thrill seekers: ride an ATV along rice field and jungle trails, then go white water rafting down a river through a green gorge. Activities run with experienced operators and safety equipment. The route can be adapted to your interests and schedule.",
+        "ru": "Программа для любителей приключений: поездка на квадроциклах по рисовым полям и тропическим тропам, затем рафтинг по реке среди зелёного ущелья. Активности проходят с опытными операторами и защитным снаряжением. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "ATV Ride",
+          "description": {
+            "en": "Ride an ATV across dirt tracks, rice fields and tropical forest. Beginners are welcome with guidance from the guide.",
+            "ru": "Поездка на квадроцикле по грунтовым дорогам, рисовым полям и тропическому лесу. Новичкам помогут инструкции гида."
+          }
+        },
+        {
+          "name": "Rafting",
+          "description": {
+            "en": "Raft down a river between cliffs and green jungle, with a helmet and life jacket provided.",
+            "ru": "Сплав по реке среди скал и зелёных джунглей — со шлемом и спасательным жилетом."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Entrance tickets",
+          "ATV and rafting equipment",
+          "Experienced activity operators",
+          "Hotel pickup and drop-off"
+        ],
+        "ru": [
+          "Входные билеты",
+          "Снаряжение для квадроциклов и рафтинга",
+          "Опытные инструкторы",
+          "Трансфер из отеля и обратно"
+        ]
+      },
+      "excludes": {
+        "en": [
+          "Meals and personal expenses",
+          "Photos or videos from the operators"
+        ],
+        "ru": ["Питание и личные расходы", "Фотографии и видео от операторов"]
+      }
+    },
+    "kintamani": {
+      "about": {
+        "en": "Enjoy the cool Bali highlands: views of Mount Batur and its crater lake, natural hot springs and a beautiful waterfall. The route can be adapted to your interests and schedule.",
+        "ru": "Прохладное нагорье Бали: виды на вулкан и кратерное озеро Батур, горячие источники и красивый водопад. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Volcano Batur",
+          "description": {
+            "en": "A viewpoint over Mount Batur, an active volcano, and its vast caldera.",
+            "ru": "Смотровая площадка с видом на действующий вулкан Батур и его огромную кальдеру."
+          }
+        },
+        {
+          "name": "Lake Batur",
+          "description": {
+            "en": "A peaceful crater lake at the foot of the volcano, with cool air and beautiful views.",
+            "ru": "Спокойное кратерное озеро у подножия вулкана, прохладный воздух и красивые виды."
+          }
+        },
+        {
+          "name": "Hot Spring Batur",
+          "description": {
+            "en": "Soak in natural hot spring pools and relax in the cool mountain air.",
+            "ru": "Расслабьтесь в природных термальных бассейнах на фоне прохладного горного воздуха."
+          }
+        },
+        {
+          "name": "Kanto Lampo Waterfall",
+          "description": {
+            "en": "A tiered waterfall flowing over rock steps, easy to reach and great for photos.",
+            "ru": "Многоступенчатый водопад, стекающий по каменным уступам. Легко добраться, отлично подходит для фотографий."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": [
+          "Hot spring and attraction tickets",
+          "Meals and personal expenses"
+        ],
+        "ru": [
+          "Билеты в горячие источники и на достопримечательности",
+          "Питание и личные расходы"
+        ]
+      }
+    },
+    "bedugul": {
+      "about": {
+        "en": "Explore central and south-west Bali: a temple by the sea, UNESCO World Heritage rice terraces and a lakeside temple in the cool highlands. The route can be adapted to your interests and schedule.",
+        "ru": "Откройте для себя центральную и юго-западную часть Бали: храм на берегу моря, рисовые террасы из списка ЮНЕСКО и храм на озере в прохладных горах. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Tanah Lot Temple",
+          "description": {
+            "en": "An iconic sea temple on a rock by the shore, especially beautiful towards sunset.",
+            "ru": "Знаменитый храм на скале у самого моря, особенно красивый ближе к закату."
+          }
+        },
+        {
+          "name": "Jatiluwih Rice Terrace",
+          "description": {
+            "en": "Vast rice terraces recognised as a UNESCO World Heritage site, watered by the traditional subak irrigation system.",
+            "ru": "Обширные рисовые террасы из списка Всемирного наследия ЮНЕСКО с традиционной ирригационной системой субак."
+          }
+        },
+        {
+          "name": "Ulun Danu Temple",
+          "description": {
+            "en": "A picturesque temple on the shore of Lake Beratan, surrounded by mountains and the cool air of Bedugul.",
+            "ru": "Живописный храм на берегу озера Братан, окружённый горами и прохладным воздухом Бедугула."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": ["Entrance tickets", "Meals and personal expenses"],
+        "ru": ["Входные билеты", "Питание и личные расходы"]
+      }
+    },
+    "nusa-penida-west": {
+      "about": {
+        "en": "Explore the west side of Nusa Penida with its dramatic cliffs and crystal-clear blue sea. Start with snorkeling, then visit the island's most famous spots. Schedule and access to some places may depend on weather and waves. The route can be adapted to your interests.",
+        "ru": "Западная часть Нуса-Пениды: драматичные скалы и прозрачное синее море. Начнём со сноркелинга, затем посетим самые известные места острова. Расписание и доступ к некоторым локациям могут зависеть от погоды и волн. Маршрут можно изменить под ваши интересы."
+      },
+      "stops": [
+        {
+          "name": "Snorkeling",
+          "description": {
+            "en": "Swim and snorkel in clear water to discover life beneath the surface.",
+            "ru": "Плавание со снорклом в прозрачной воде и знакомство с подводным миром."
+          }
+        },
+        {
+          "name": "Kelingking Beach",
+          "description": {
+            "en": "A T-Rex shaped cliff with a white sand beach below, the most iconic view on Nusa Penida.",
+            "ru": "Скала в форме тираннозавра с белым песчаным пляжем внизу — самый узнаваемый вид Нуса-Пениды."
+          }
+        },
+        {
+          "name": "Broken Beach",
+          "description": {
+            "en": "A natural rock arch (Pasih Uug) where the sea flows into a lagoon beneath the cliffs.",
+            "ru": "Природная каменная арка (Pasih Uug), через которую море попадает в лагуну под утёсами."
+          }
+        },
+        {
+          "name": "Angel Billabong Beach",
+          "description": {
+            "en": "A natural clifftop pool with clear blue water. Access and safety depend on the tide and waves, so please follow your guide's advice.",
+            "ru": "Природный бассейн на краю скал с прозрачной голубой водой. Доступ и безопасность зависят от приливов и волн — следуйте указаниям гида."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Fast boat tickets and island transport",
+          "Snorkeling equipment",
+          "Hotel pickup and drop-off"
+        ],
+        "ru": [
+          "Билеты на скоростную лодку и транспорт на острове",
+          "Снаряжение для снорклинга",
+          "Трансфер из отеля и обратно"
+        ]
+      },
+      "excludes": {
+        "en": [
+          "Meals and personal expenses",
+          "Photos or videos from the operator"
+        ],
+        "ru": ["Питание и личные расходы", "Фотографии и видео от оператора"]
+      }
+    },
+    "nusa-penida-east": {
+      "about": {
+        "en": "Explore the east side of Nusa Penida: a white sand beach, a hidden cove and a tree house with wide views over the cliffs and ocean. The route can be adapted to your interests and schedule.",
+        "ru": "Восточная часть Нуса-Пениды: белоснежный пляж, скрытая бухта и дом на дереве с видом на скалы и океан. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Diamond Beach",
+          "description": {
+            "en": "A white sand beach beneath towering limestone cliffs, reached by a stairway down to the shore.",
+            "ru": "Белоснежный пляж под высокими известняковыми скалами, к нему ведёт лестница."
+          }
+        },
+        {
+          "name": "Atuh Beach",
+          "description": {
+            "en": "A secluded cove with rock formations and turquoise water.",
+            "ru": "Укромная бухта со скальными образованиями и бирюзовой водой."
+          }
+        },
+        {
+          "name": "Tree House",
+          "description": {
+            "en": "A tree house with sweeping views of the cliffs and sea, a popular photo spot.",
+            "ru": "Дом на дереве с панорамным видом на скалы и океан — популярное место для фото."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Fast boat tickets and island transport",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Билеты на скоростную лодку и транспорт на острове",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": [
+          "Meals and personal expenses",
+          "Entrance tickets where required"
+        ],
+        "ru": ["Питание и личные расходы", "Входные билеты, если требуются"]
+      }
+    },
+    "waterfall": {
+      "about": {
+        "en": "A tour for waterfall lovers, from wide and easy-to-reach falls to one hidden inside a gorge. Bring a change of clothes and swimwear. The route can be adapted to your interests and schedule.",
+        "ru": "Тур для любителей водопадов: от широких и доступных до спрятанных в ущелье. Возьмите сменную одежду и купальник. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Tegenungan Waterfall",
+          "description": {
+            "en": "A wide, easily accessible waterfall in Gianyar with viewing areas and great photo spots.",
+            "ru": "Широкий водопад в Гианьяре с удобным доступом и площадками для обзора и фотографий."
+          }
+        },
+        {
+          "name": "Kanto Lampo Waterfall",
+          "description": {
+            "en": "A tiered waterfall flowing over rock steps, easy to reach and great for photos.",
+            "ru": "Многоступенчатый водопад, стекающий по каменным уступам. Легко добраться, отлично подходит для фотографий."
+          }
+        },
+        {
+          "name": "Tukad Cepung Waterfall",
+          "description": {
+            "en": "A waterfall inside a cave-like gorge where sunbeams sometimes stream in, depending on time and weather. Requires a short walk and crossing a shallow stream.",
+            "ru": "Водопад внутри пещеры-ущелья; в солнечную погоду внутрь могут попадать лучи света. Нужно немного пройти и пересечь неглубокий ручей."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": ["Entrance tickets", "Meals and personal expenses"],
+        "ru": ["Входные билеты", "Питание и личные расходы"]
+      }
+    },
+    "animal": {
+      "about": {
+        "en": "A fun tour for families and animal lovers: a bird and reptile park, a zoo and the monkey forest in Ubud. The route can be adapted to your interests and schedule.",
+        "ru": "Увлекательный тур для семей и любителей животных: парк птиц и рептилий, зоопарк и лес обезьян в Убуде. Маршрут можно изменить под ваши интересы и расписание."
+      },
+      "stops": [
+        {
+          "name": "Bird Park and Reptile Park",
+          "description": {
+            "en": "See a wide variety of tropical birds and reptiles, ideal for families and children.",
+            "ru": "Разнообразные тропические птицы и рептилии — отличный вариант для семей с детьми."
+          }
+        },
+        {
+          "name": "Bali Zoo",
+          "description": {
+            "en": "A zoo with many animal species and chances to feed and meet the animals up close.",
+            "ru": "Зоопарк с разными видами животных, где можно покормить их и познакомиться поближе."
+          }
+        },
+        {
+          "name": "Monkey Forest",
+          "description": {
+            "en": "A sacred forest in Ubud where long-tailed macaques roam among temples and trees. Keep your belongings secure.",
+            "ru": "Священный лес в Убуде, где длиннохвостые макаки живут среди храмов и деревьев. Держите вещи под присмотром."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": ["Park entrance tickets", "Meals and personal expenses"],
+        "ru": ["Входные билеты в парки", "Питание и личные расходы"]
+      }
+    },
+    "bali-safari": {
+      "about": {
+        "en": "A family-friendly safari experience: ride a safari vehicle through open habitats and see zebras, rhinos and other animals up close. There are also shows including animal shows and elephant rides.",
+        "ru": "Семейное сафари: поездка на сафари-автобусе по открытым вольерам, где можно увидеть зебр, носорогов и других животных вблизи. Там также проводятся различные представления, в том числе с участием животных, а также можно покататься на слоне"
+      },
+      "stops": [
+        {
+          "name": "Bali Safari",
+          "description": {
+            "en": "Tour open habitats by safari bus and watch zebras, rhinos and other animals up close. Not only that, but there are also animal shows.",
+            "ru": "Путешествие на сафари-автобусе по открытым местам обитания: зебры, носороги и другие животные совсем рядом. Кроме того, здесь проходят шоу с участием животных."
+          }
+        }
+      ],
+      "includes": {
+        "en": [
+          "Private car and driver",
+          "Hotel pickup and drop-off",
+          "Flexible route planning"
+        ],
+        "ru": [
+          "Личный автомобиль и водитель",
+          "Трансфер из отеля и обратно",
+          "Гибкое планирование маршрута"
+        ]
+      },
+      "excludes": {
+        "en": ["Safari entrance tickets", "Meals and personal expenses"],
+        "ru": ["Входные билеты в сафари-парк", "Питание и личные расходы"]
+      }
+    }
+  }
+}

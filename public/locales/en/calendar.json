@@ -1,0 +1,164 @@
+{
+  "calendar": {
+    "eyebrow": {
+      "en": "Plan your Bali trip",
+      "ru": "Планируйте поездку на Бали"
+    },
+    "title": {
+      "en": "Tour availability",
+      "ru": "Доступность экскурсий"
+    },
+    "description": {
+      "en": "Select a date to check sample bookings or ask about an available day. This calendar uses demo data.",
+      "ru": "Выберите дату, чтобы посмотреть примеры бронирований или уточнить свободный день. Календарь использует демонстрационные данные."
+    },
+    "previousYear": {
+      "en": "Previous year",
+      "ru": "Предыдущий год"
+    },
+    "nextYear": {
+      "en": "Next year",
+      "ru": "Следующий год"
+    },
+    "weekdays": {
+      "mon": {
+        "en": "Mo",
+        "ru": "Пн"
+      },
+      "tue": {
+        "en": "Tu",
+        "ru": "Вт"
+      },
+      "wed": {
+        "en": "We",
+        "ru": "Ср"
+      },
+      "thu": {
+        "en": "Th",
+        "ru": "Чт"
+      },
+      "fri": {
+        "en": "Fr",
+        "ru": "Пт"
+      },
+      "sat": {
+        "en": "Sa",
+        "ru": "Сб"
+      },
+      "sun": {
+        "en": "Su",
+        "ru": "Вс"
+      }
+    },
+    "months": {
+      "january": {
+        "en": "January",
+        "ru": "Январь"
+      },
+      "february": {
+        "en": "February",
+        "ru": "Февраль"
+      },
+      "march": {
+        "en": "March",
+        "ru": "Март"
+      },
+      "april": {
+        "en": "April",
+        "ru": "Апрель"
+      },
+      "may": {
+        "en": "May",
+        "ru": "Май"
+      },
+      "june": {
+        "en": "June",
+        "ru": "Июнь"
+      },
+      "july": {
+        "en": "July",
+        "ru": "Июль"
+      },
+      "august": {
+        "en": "August",
+        "ru": "Август"
+      },
+      "september": {
+        "en": "September",
+        "ru": "Сентябрь"
+      },
+      "october": {
+        "en": "October",
+        "ru": "Октябрь"
+      },
+      "november": {
+        "en": "November",
+        "ru": "Ноябрь"
+      },
+      "december": {
+        "en": "December",
+        "ru": "Декабрь"
+      }
+    },
+    "yearOverview": {
+      "en": "Choose date · X: day · Y: month",
+      "ru": "Выберите дату · X: день · Y: месяц"
+    },
+    "month": {
+      "en": "Month",
+      "ru": "Месяц"
+    },
+    "available": {
+      "en": "Available",
+      "ru": "Свободно"
+    },
+    "booked": {
+      "en": "Booked",
+      "ru": "Занято"
+    },
+    "bookingTitle": {
+      "en": "Ask about this date",
+      "ru": "Уточнить дату"
+    },
+    "chooseDate": {
+      "en": "Select an available date on the calendar first.",
+      "ru": "Сначала выберите свободную дату в календаре."
+    },
+    "selectedDate": {
+      "en": "Selected date: {{date}}",
+      "ru": "Выбранная дата: {{date}}"
+    },
+    "bookOnWhatsApp": {
+      "en": "Ask on WhatsApp",
+      "ru": "Уточнить в WhatsApp"
+    },
+    "bookingDetails": {
+      "en": "Booking details",
+      "ru": "Детали бронирования"
+    },
+    "alreadyBooked": {
+      "en": "This date is already booked",
+      "ru": "Эта дата уже забронирована"
+    },
+    "availableDate": {
+      "en": "This date is available",
+      "ru": "Эта дата свободна"
+    },
+    "bookedBy": {
+      "en": "Booked by",
+      "ru": "Забронировал(а)"
+    },
+    "tour": {
+      "en": "Tour",
+      "ru": "Тур"
+    },
+    "availableDescription": {
+      "en": "No booking has been recorded for this date.",
+      "ru": "На эту дату бронирований пока нет."
+    },
+    "detailsPrompt": {
+      "en": "Choose a date to see booking details.",
+      "ru": "Выберите дату, чтобы увидеть детали бронирования."
+    }
+  }
+}

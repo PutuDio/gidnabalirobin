@@ -1,0 +1,48 @@
+{
+  "contact": {
+    "eyebrow": {
+      "en": "Let's talk",
+      "ru": "Давайте поговорим"
+    },
+    "title": {
+      "en": "Contact Me",
+      "ru": "Связаться со мной"
+    },
+    "description": {
+      "en": "Ready to plan your dream Bali trip? Reach out to me anytime.",
+      "ru": "Готовы спланировать поездку своей мечты на Бали? Свяжитесь со мной в любое время."
+    },
+    "whatsappButton": {
+      "en": "Chat on WhatsApp",
+      "ru": "Написать в WhatsApp"
+    },
+    "name": {
+      "en": "Name",
+      "ru": "Имя"
+    },
+    "email": {
+      "en": "Email",
+      "ru": "Электронная почта"
+    },
+    "sendVia": {
+      "en": "Send via",
+      "ru": "Отправить через"
+    },
+    "messagePlaceholder": {
+      "en": "What would you like to ask?",
+      "ru": "Что вы хотели бы спросить?"
+    },
+    "sendMessage": {
+      "en": "Send message",
+      "ru": "Отправить сообщение"
+    },
+    "message": {
+      "en": "Hi Gidna Bali Robin,\nI visited your website and would like to inquire about planning a trip to Bali.\n\n📋 GENERAL INQUIRY\n• Name: [Your Name]\n• Estimated Travel Dates: [e.g., October 2026 / Specific Dates]\n• Number of Guests: [Number] People\n\n💬 I NEED HELP WITH:\n(Please chat/type below which one you prefer)\n1. Creating a fully customized itinerary from scratch.\n2. Asking general questions about your day-tour services.\n3. Airport pickup / transport-only rental.\n\nMy Message / Questions: [Type your questions or desired destinations here]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ посетил(а) ваш сайт и хочу узнать о планировании поездки на Бали.\n\n📋 ОБЩИЙ ЗАПРОС\n• Имя: [Ваше имя]\n• Примерные даты поездки: [напр., октябрь 2026 / конкретные даты]\n• Количество гостей: [Число] чел.\n\n💬 МНЕ НУЖНА ПОМОЩЬ С:\n(Напишите ниже, что вас интересует)\n1. Создание индивидуального маршрута с нуля.\n2. Общие вопросы об однодневных турах.\n3. Трансфер из аэропорта / аренда транспорта.\n\nМой вопрос / сообщение: [Напишите ваши вопросы или желаемые направления]\n\nСпасибо!"
+    },
+    "telegramButton": {
+      "en": "Chat on Telegram",
+      "ru": "Написать в Telegram"
+    }
+  }
+}

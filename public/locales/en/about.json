@@ -1,0 +1,60 @@
+{
+  "about": {
+    "eyebrow": {
+      "en": "Meet your local guide",
+      "ru": "Ваш местный гид"
+    },
+    "features": {
+      "privateTours": {
+        "en": "Private tours",
+        "ru": "Индивидуальные туры"
+      },
+      "russianSpeaking": {
+        "en": "Russian-speaking",
+        "ru": "Русскоговорящий гид"
+      },
+      "airportTransfer": {
+        "en": "Airport transfer",
+        "ru": "Трансфер из аэропорта"
+      },
+      "support": {
+        "en": "24/7 support",
+        "ru": "Поддержка 24/7"
+      }
+    },
+    "title": {
+      "en": "Gidna Bali Robin",
+      "ru": "Гид на Бали Робин"
+    },
+    "description": [
+      {
+        "en": "I am a licensed Russian-speaking tour guide in Bali, dedicated to helping travelers enjoy a comfortable, relaxing, and unforgettable journey around the Island of the Gods.",
+        "ru": "Я лицензированный русскоговорящий гид на Бали, который поможет вам комфортно, спокойно и интересно познакомиться с красотой острова Бали."
+      },
+      {
+        "en": "I provide private Bali tours tailored to your travel style and preferences, including nature trips, cultural experiences, beaches, sunset spots, and hidden gems across the island.",
+        "ru": "Я предлагаю индивидуальные туры по самым интересным местам острова: природа, культура, пляжи, красивые закаты и скрытые уголки Бали. Все путешествия подбираются индивидуально под ваши пожелания и стиль отдыха."
+      },
+      {
+        "en": "I also offer reliable airport transfer services from the airport to your hotel and back, ensuring your trip in Bali is smooth and convenient from the very beginning.",
+        "ru": "Также я предоставляю услуги трансфера из аэропорта в отель и обратно, чтобы ваше путешествие было удобным с первого дня пребывания на Бали."
+      }
+    ],
+    "mission": {
+      "en": "Every tour is designed to be flexible, personal, and enjoyable — so you can experience Bali without worries. «More than just a tour, experience Bali like a local.»",
+      "ru": "Моя цель — сделать ваш отдых максимально комфортным, гибким и незабываемым.«Больше чем просто тур — почувствуйте Бали как местный житель.»"
+    },
+    "image": "/img/Profile.jpeg",
+    "imageAlt": {
+      "en": "Russian Bali Journey Team",
+      "ru": "Команда Russian Bali Journey"
+    },
+    "badge": {
+      "value": "20+",
+      "label": {
+        "en": "Years Experience",
+        "ru": "Лет опыта"
+      }
+    }
+  }
+}

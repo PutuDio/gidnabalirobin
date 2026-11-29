@@ -1,0 +1,214 @@
+{
+  "gallery": {
+    "title": {
+      "en": "Gallery",
+      "ru": "Галерея"
+    },
+    "subtitle": {
+      "en": "Moments captured across Bali",
+      "ru": "Моменты со всего Бали"
+    },
+    "photosLabel": {
+      "en": "Photos",
+      "ru": "Фото"
+    },
+    "videosLabel": {
+      "en": "Videos",
+      "ru": "Видео"
+    },
+    "images": [
+      {
+        "img": "/img/Gallery/Gallery.webp",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (1).webp",
+        "en": "Serangan Beach",
+        "ru": "Пляж Серанган"
+      },
+      {
+        "img": "/img/Gallery/Gallery (2).webp",
+        "en": "Serangan Beach",
+        "ru": "Пляж Серанган"
+      },
+      {
+        "img": "/img/Gallery/Gallery (3).webp",
+        "en": "Ulun Danu Temple",
+        "ru": "Храм Улун Дану"
+      },
+      {
+        "img": "/img/Gallery/Gallery (4).webp",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (5).webp",
+        "en": "Singapadu Village (Ubud)",
+        "ru": "Деревня Сингападу (Убуд)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (6).webp",
+        "en": "Rice Terrace Tegallalang",
+        "ru": "Рисовые террасы Тегаллаланг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (7).webp",
+        "en": "Tanah Lot Temple",
+        "ru": "Храм Танах Лот"
+      },
+      {
+        "img": "/img/Gallery/Gallery (8).webp",
+        "en": "Rice Terrace Jatiluwih",
+        "ru": "Рисовые террасы Джатилувих"
+      },
+      {
+        "img": "/img/Gallery/Gallery (9).webp",
+        "en": "Jimbaran",
+        "ru": "Джимбаран"
+      },
+      {
+        "img": "/img/Gallery/Gallery (10).webp",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (11).webp",
+        "en": "Batuan Village (Ubud)",
+        "ru": "Деревня Батуан (Убуд)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (12).webp",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "img": "/img/Gallery/Gallery (13).webp",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "img": "/img/Gallery/Gallery (14).webp",
+        "en": "Volcano Batur",
+        "ru": "Вулкан Батур"
+      },
+      {
+        "img": "/img/Gallery/Gallery (15).webp",
+        "en": "Tibumana Waterfall (Gianyar)",
+        "ru": "Водопад Тибумана (Гианьяр)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (16).webp",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (17).webp",
+        "en": "Volcano Batur (Kintamani)",
+        "ru": "Вулкан Батур (Кинтамани)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (18).webp",
+        "en": "Tirta Gangga(Water Place)",
+        "ru": "Тирта Ганга(Водный Дворец)"
+      },
+      {
+        "img": "/img/Gallery/Gallery (19).webp",
+        "en": "Rice Terrace Tegallalang",
+        "ru": "Рисовые террасы Тегаллаланг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (20).webp",
+        "en": "Nusa Penida Port",
+        "ru": "Порт Нуса Пенида"
+      },
+      {
+        "img": "/img/Gallery/Gallery (21).webp",
+        "en": "Ulun Danu Temple",
+        "ru": "Храм Улун Дану"
+      },
+      {
+        "img": "/img/Gallery/Gallery (22).webp",
+        "en": "Lempuyang Temple",
+        "ru": "Храм Лемпуянг"
+      },
+      {
+        "img": "/img/Gallery/Gallery (23).webp",
+        "en": "Nusa Penida — East",
+        "ru": "Нуса Пенида — Восток"
+      },
+      {
+        "img": "/img/Gallery/Gallery (24).webp",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      }
+    ],
+    "videos": [
+      {
+        "src": "/videos/Gallery_1_hf4yvw.mp4",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "src": "/videos/Gallery_2_o8g02l.mp4",
+        "en": "Coffee Plantation",
+        "ru": "Кофейная Плантация"
+      },
+      {
+        "src": "/videos/Gallery_3_rqmiku.mp4",
+        "en": "Reptile Park",
+        "ru": "Парк Рептилий"
+      },
+      {
+        "src": "/videos/Gallery_4_hu0cl8.mp4",
+        "en": "Group Tour",
+        "ru": "Групповой Тур"
+      },
+      {
+        "src": "/videos/Gallery_5_dj8zwu.mp4",
+        "en": "Nusa Penida Port",
+        "ru": "Порт Нуса Пенида"
+      },
+      {
+        "src": "/videos/Gallery_6_c99kiv.mp4",
+        "en": "Ujung Park",
+        "ru": "Парк Уджунг"
+      },
+      {
+        "src": "/videos/Restorant_hk3bjx.mp4",
+        "en": "Restaurant",
+        "ru": "Ресторан"
+      },
+      {
+        "src": "/videos/Gallery_7_icgv52.mov",
+        "en": "Nusa Penida",
+        "ru": "Нуса Пенида"
+      },
+      {
+        "src": "/videos/Melukad_smd78m.mp4",
+        "en": "Melukat",
+        "ru": "Мелукат"
+      },
+      {
+        "src": "/videos/Rafting_x4lxtb.mp4",
+        "en": "Rafting",
+        "ru": "Рафтинг"
+      },
+      {
+        "src": "/videos/Sanur_Port_b3ouah.mp4",
+        "en": "Sanur Port",
+        "ru": "Порт Санур"
+      },
+      {
+        "src": "/videos/ATV_bw7vhk.mp4",
+        "en": "ATV",
+        "ru": "АТВ"
+      },
+      {
+        "src": "/videos/Pantai_Melasti_r00bgx.mp4",
+        "en": "Weadding Ceremony",
+        "ru": "Церемония бракосочетания"
+      }
+    ]
+  }
+}

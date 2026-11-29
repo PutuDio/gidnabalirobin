@@ -1,0 +1,46 @@
+{
+  "home": {
+    "spotlightTitle": {
+      "en": "See It Yourself",
+      "ru": "Увидьте всё сами"
+    },
+    "spotlightDescription": {
+      "en": "See Bali beyond the usual itinerary. From hidden waterfalls and sacred temples to rice terraces and quiet coastal roads, every journey is shaped around real places, local stories, and your own pace with a trusted Russian-speaking guide.",
+      "ru": "Увидьте Бали за пределами обычных маршрутов. От скрытых водопадов и священных храмов до рисовых террас и тихих прибрежных дорог — каждая поездка строится вокруг настоящих мест, местных историй и вашего ритма вместе с надёжным русскоязычным гидом."
+    }
+  },
+  "hero": {
+    "headline": {
+      "en": "Discover The Real Bali With Local Russian-Speaking Guides",
+      "ru": "Откройте настоящий Бали с русскоговорящими гидами"
+    },
+    "subheadline": {
+      "en": "Private tour • Airport pickup • Custom trip • Local experience • Trusted service",
+      "ru": "Частные туры • Трансфер из аэропорта • Индивидуальные поездки • Местный опыт • Надежный сервис"
+    },
+    "exploreTours": {
+      "en": "Explore Tours",
+      "ru": "Исследовать туры"
+    },
+    "trustPoint1": {
+      "en": "Since 2006",
+      "ru": "С 2006 года"
+    },
+    "trustPoint2": {
+      "en": "Licensed Russian Guidelines",
+      "ru": "Лицензированные русскоязычные гиды"
+    },
+    "trustPoint3": {
+      "en": "24/7 Service",
+      "ru": "Сервис 24/7"
+    },
+    "whatsappBooking": {
+      "en": "WhatsApp Booking",
+      "ru": "Бронирование в WhatsApp"
+    },
+    "bookingMessage": {
+      "en": "Hi Gidna Bali Robin,\nI would like to book a tour with the following details:\n\n📋 BOOKING DETAILS\n• Name: [Your Name]\n• Tour Package: [Package Name]\n• Date: [Tour Date]\n• Participants: [Number] Pax\n• Pickup Location / Hotel: [Hotel Name / Area]\n\n✨ CUSTOMIZATION & NOTES\n• Custom Itinerary: [Leave blank if you stick to the default package, or write your custom destinations here]\n• Special Request: [Any specific needs, e.g., baby car seat, dietary restrictions]\n\nThank you!",
+      "ru": "Привет, Gidna Bali Robin,\nЯ хочу забронировать тур со следующими данными:\n\n📋 ДЕТАЛИ БРОНИРОВАНИЯ\n• Имя: [Ваше имя]\n• Тур: [Название тура]\n• Дата: [Дата тура]\n• Участники: [Количество] чел.\n• Место посадки / Отель: [Название отеля / район]\n\n✨ ПОЖЕЛАНИЯ И ПРИМЕЧАНИЯ\n• Индивидуальный маршрут: [Оставьте пустым, если вас устраивает стандартный пакет, или напишите свои пожелания]\n• Особые пожелания: [Например: детское кресло, диетические ограничения]\n\nСпасибо!"
+    }
+  }
+}

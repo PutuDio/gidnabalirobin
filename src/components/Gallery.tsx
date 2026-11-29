@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { useTranslation } from '../lib/i18n';
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import ScrollReveal from './ScrollReveal';
 import { Volume2, VolumeX, ChevronLeft, ChevronRight } from 'lucide-react';
 
 type ImgItem = { img: string; en: string; ru: string };
@@ -310,7 +311,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
         {/* Wrapper tengah + arrow kiri-kanan di samping card */}
         <div className="flex items-center justify-center gap-3 px-4">
           {/* Arrow Prev */}
-          <button
+          <button aria-label="Previous video"
             onClick={prev}
             className="flex-shrink-0 p-2 rounded-full bg-white/10 active:bg-white/25 text-white border border-white/20 touch-manipulation"
           >
@@ -338,7 +339,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
             </p>
 
             {/* Mute button */}
-            <button
+            <button aria-label={muted ? 'Unmute video' : 'Mute video'}
               onClick={() => setMuted(m => !m)}
               className="absolute top-3 right-3 p-2 rounded-full bg-black/50 text-white border border-white/20 touch-manipulation"
             >
@@ -351,6 +352,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
                 <button
                   key={i}
                   onClick={() => setActiveIdx(i)}
+                  aria-label={`Go to video ${i + 1}`}
                   className={`rounded-full transition-all duration-300 touch-manipulation ${
                     i === activeIdx ? 'bg-white w-5 h-1.5' : 'bg-white/40 w-1.5 h-1.5'
                   }`}
@@ -360,7 +362,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
           </div>
 
           {/* Arrow Next */}
-          <button
+          <button aria-label="Next video"
             onClick={next}
             className="flex-shrink-0 p-2 rounded-full bg-white/10 active:bg-white/25 text-white border border-white/20 touch-manipulation"
           >
@@ -375,15 +377,13 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
       <div className="hidden md:block">
         {/* Wrapper posisi relatif untuk mute button */}
         <div className="relative">
-
           {/* Mute button — pojok kanan atas, di luar flex track */}
-          <button
+          <button aria-label={muted ? 'Unmute video' : 'Mute video'}
             onClick={() => setMuted(m => !m)}
             className="absolute -top-2 right-4 z-50 p-2 rounded-full bg-black/50 hover:bg-black/70 text-white border border-white/20 transition"
           >
             {muted ? <VolumeX size={15} /> : <Volume2 size={15} />}
           </button>
-
           {/* Flex track: displayOrder memastikan activeIdx selalu di slot tengah */}
           <div className="flex items-center justify-center gap-4 overflow-visible px-4">
             {displayOrder.map((vidIdx, slotIdx) => {
@@ -456,7 +456,7 @@ function VideoSlider({ videos, lang }: { videos: VidItem[]; lang: 'en' | 'ru' })
 }
 
 // ─── Main Gallery ─────────────────────────────────────────────────────────────
-export default function Gallery() {
+export default function Gallery({ showVideos = true }: { showVideos?: boolean } = {}) {
   const { t, galleryImages, galleryVideos, i18n } = useTranslation('common');
   const lang = i18n.language as 'en' | 'ru';
 
@@ -471,78 +471,53 @@ export default function Gallery() {
   ];
 
   return (
-    <section className="py-16 md:py-20 bg-primary overflow-hidden" id="gallery">
+    <section className="py-24 md:py-32 bg-neutral overflow-hidden" id="gallery">
 
       {/* Header */}
-      <motion.div
-        className="max-w-7xl mx-auto px-4 mb-8 md:mb-10 text-center"
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        exit={{ opacity: 0, y: 20 }}
-        viewport={{ once: false, amount: 0.3 }}
-        transition={{ duration: 0.6 }}
-      >
+      <ScrollReveal className="max-w-7xl mx-auto px-6 mb-10 md:mb-14 text-left">
         <h2
-          className="text-3xl md:text-5xl font-bold text-white mb-2"
-          style={{ fontFamily: 'Cormorant Garamond, serif' }}
+          className="text-4xl md:text-6xl font-bold text-gray-900 mb-3 tracking-tight"
+          style={{ fontFamily: 'Outfit, sans-serif' }}
         >
           {t('gallery.title')}
         </h2>
-        <p className="text-gray-500 text-sm md:text-base">{t('gallery.subtitle')}</p>
-      </motion.div>
+        <p className="text-muted text-sm md:text-base">{t('gallery.subtitle')}</p>
+      </ScrollReveal>
 
       {/* Label foto */}
-      <p className="text-[10px] md:text-xs font-semibold uppercase tracking-widest text-gray-400 text-center mb-4">
+      <p className="text-[10px] md:text-xs font-semibold uppercase tracking-[0.18em] text-muted text-left max-w-7xl mx-auto px-6 mb-4">
         {t('gallery.photosLabel')}
       </p>
 
       {/* 3 baris foto — drag + auto-scroll */}
-      <div className="flex flex-col gap-2 md:gap-3 mb-12 md:mb-16">
+      <div className="flex flex-col gap-2 md:gap-3 mb-14 md:mb-20">
         {rows.map((row, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, x: row.reverse ? 40 : -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: row.reverse ? 20 : -20 }}
-            viewport={{ once: false, amount: 0.2 }}
-            transition={{ duration: 0.6, delay: i * 0.08 }}
-          >
+          <ScrollReveal key={i} delay={i * 0.08}>
             <PhotoStrip items={row.items} lang={lang} reverse={row.reverse} />
-          </motion.div>
+          </ScrollReveal>
         ))}
       </div>
 
       {/* Video section */}
-      <div className="bg-primary py-12 md:py-16 px-4">
-        <motion.div
-          className="text-center mb-8 md:mb-10"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 10 }}
-          viewport={{ once: false, amount: 0.3 }}
-          transition={{ duration: 0.6 }}
-        >
-          <p className="text-[10px] md:text-xs font-semibold uppercase tracking-widest text-white/50 mb-2">
+      {showVideos && (
+        <div className="max-w-7xl mx-auto bg-ink rounded-2xl py-12 md:py-16 px-4 md:px-10">
+        <ScrollReveal className="text-left mb-8 md:mb-10">
+          <p className="text-[10px] md:text-xs font-semibold uppercase tracking-[0.18em] text-primary mb-2">
             {t('gallery.videosLabel')}
           </p>
           <h3
-            className="text-2xl md:text-3xl font-bold text-white"
-            style={{ fontFamily: 'Cormorant Garamond, serif' }}
+            className="text-2xl md:text-3xl font-bold text-white tracking-tight"
+            style={{ fontFamily: 'Outfit, sans-serif' }}
           >
             {t('gallery.subtitle')}
           </h3>
-        </motion.div>
+        </ScrollReveal>
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 20 }}
-          viewport={{ once: false, amount: 0.2 }}
-          transition={{ duration: 0.7, delay: 0.15 }}
-        >
+        <ScrollReveal delay={0.15}>
           <VideoSlider videos={galleryVideos as VidItem[]} lang={lang} />
-        </motion.div>
-      </div>
+        </ScrollReveal>
+        </div>
+      )}
     </section>
   );
 }

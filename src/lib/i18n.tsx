@@ -1,6 +1,17 @@
 'use client';
 import React, { createContext, useContext, useState, ReactNode, useEffect } from 'react';
-import data from '../../public/locales/en/common.json';
+import general from '../../public/locales/en/general.json';
+import home from '../../public/locales/en/home.json';
+import tours from '../../public/locales/en/tours.json';
+import gallery from '../../public/locales/en/gallery.json';
+import calendar from '../../public/locales/en/calendar.json';
+import testimonials from '../../public/locales/en/testimonials.json';
+import about from '../../public/locales/en/about.json';
+import contact from '../../public/locales/en/contact.json';
+import weather from '../../public/locales/en/weather.json';
+import tourDetails from '../../public/locales/en/tour-details.json';
+
+const data = { ...general, ...home, ...tours, ...gallery, ...calendar, ...testimonials, ...about, ...contact, ...weather, ...tourDetails };
 
 type Language = 'en' | 'ru';
 
@@ -28,11 +39,10 @@ interface LanguageContextProps {
   t: (key: string, replacements?: Record<string, string>) => string;
   getHighlights: (tourId: string) => string[];
   tourItems:        typeof data.tourPackages.items;
-  destinationItems: typeof data.destinations.items;
-  // ✅ Tambahan baru
   galleryImages:    typeof data.gallery.images;
   galleryVideos:    typeof data.gallery.videos;
   testimonialItems: typeof data.testimonials.items;
+  tourDetails: typeof tourDetails.tourDetails;
   whatsappNumber:   string;
   telegramUsername: string;
 }
@@ -78,11 +88,11 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
       t,
       getHighlights,
       tourItems:        data.tourPackages.items,
-      destinationItems: data.destinations.items,
       galleryImages:    data.gallery.images,
       galleryVideos:    data.gallery.videos,
       testimonialItems: data.testimonials.items,
-      whatsappNumber:   data.whatsappNumber,
+      tourDetails: data.tourDetails,
+      whatsappNumber: data.whatsappNumber,
       telegramUsername: data.telegramUsername,
     }}>
       {children}
@@ -98,11 +108,11 @@ export const useTranslation = (ns?: string) => {
     t:                context.t,
     getHighlights:    context.getHighlights,
     tourItems:        context.tourItems,
-    destinationItems: context.destinationItems,
     galleryImages:    context.galleryImages,
     galleryVideos:    context.galleryVideos,
     testimonialItems: context.testimonialItems,
-    whatsappNumber:   context.whatsappNumber,
+    tourDetails: context.tourDetails,
+    whatsappNumber: context.whatsappNumber,
     telegramUsername: context.telegramUsername,
     i18n: {
       language:       context.language,
