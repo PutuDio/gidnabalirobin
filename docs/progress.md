@@ -509,3 +509,8 @@
   - Review lengkap tetap tidak berubah di modal `Read full review`.
 - Review lama di database tidak perlu diedit atau dimigrasikan; aturan baru diterapkan saat render.
 - `npm run build` berhasil.
+
+## Checkpoint 2026-12-03 — Jarak Antar Booking di `/status`
+
+- Daftar booking pada balasan `/status` sekarang dipisahkan dua newline agar setiap tanggal dan catatannya terbaca sebagai blok terpisah.
+- Verifikasi `npm run build` berhasil.

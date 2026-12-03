@@ -393,7 +393,7 @@ export async function POST(request: Request) {
     if (rows.length === 0) {
       reply = `📋 *Jadwal Booking (${month}/${year}):*\nBelum ada tanggal yang terbooking bulan ini.`;
     } else {
-      const items = rows.map(r => `• \`${r.date}\`: ${r.note || 'Booked'}`).join('\n');
+      const items = rows.map(r => `• \`${r.date}\`: ${r.note || 'Booked'}`).join('\n\n');
       reply = `📋 *Jadwal Booking (${month}/${year}):*\n\n${items}\n\n_Total: ${rows.length} hari terbooking._`;
     }
   } else {
