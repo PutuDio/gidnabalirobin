@@ -514,3 +514,12 @@
 
 - Daftar booking pada balasan `/status` sekarang dipisahkan dua newline agar setiap tanggal dan catatannya terbaca sebagai blok terpisah.
 - Verifikasi `npm run build` berhasil.
+
+## Checkpoint 2026-12-03 — Pemilih Bulan dan Tahun Jadwal Telegram
+
+- `/status` sekarang menampilkan keyboard pilihan tahun dan bulan sebelum mengambil data booking.
+- Tombol `📅 Jadwal Bulan Ini` juga membuka pilihan yang sama.
+- Tahun dapat digeser ke tahun sebelumnya/berikutnya, lalu bulan dipilih dari 12 tombol.
+- Hasil status menampilkan booking sesuai bulan dan tahun yang dipilih, dengan jarak antar booking tetap dipertahankan.
+- Tombol `🔙 Pilih bulan lain` tersedia setelah hasil tampil.
+- Verifikasi `npm run build` berhasil.

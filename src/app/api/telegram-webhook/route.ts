@@ -140,6 +140,48 @@ async function buildCalendarKeyboard(year: number, month: number) {
   return { monthName, year, month, keyboard };
 }
 
+async function buildStatusMonthKeyboard(year: number) {
+  const monthNames = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+  const months = monthNames.map((name, index) => ({ text: name, callback_data: `status:month:${year}-${String(index + 1).padStart(2, '0')}` }));
+  return {
+    inline_keyboard: [
+      [{ text: '◀️ Tahun sebelumnya', callback_data: `status:year:${year - 1}` }, { text: `${year}`, callback_data: 'noop' }, { text: 'Tahun berikutnya ▶️', callback_data: `status:year:${year + 1}` }],
+      months.slice(0, 3),
+      months.slice(3, 6),
+      months.slice(6, 9),
+      months.slice(9, 12),
+    ],
+  };
+}
+
+async function buildStatusReply(year: number, month: number) {
+  const monthNames = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+  const from = `${year}-${String(month).padStart(2, '0')}-01`;
+  const lastDay = new Date(year, month, 0).getDate();
+  const to = `${year}-${String(month).padStart(2, '0')}-${String(lastDay).padStart(2, '0')}`;
+  const rows = await db.select({ date: bookedDates.date, note: bookedDates.note })
+    .from(bookedDates)
+    .where(and(eq(bookedDates.status, 'booked'), gte(bookedDates.date, from), lte(bookedDates.date, to)))
+    .orderBy(asc(bookedDates.date));
+  if (rows.length === 0) return `📋 *Jadwal Booking (${monthNames[month - 1]} ${year}):*\nBelum ada tanggal yang terbooking.`;
+  const items = rows.map(r => `• \`${r.date}\`: ${r.note || 'Booked'}`).join('\n\n');
+  return `📋 *Jadwal Booking (${monthNames[month - 1]} ${year}):*\n\n${items}\n\n_Total: ${rows.length} hari terbooking._`;
+}
+async function handleStatusCallback(token: string, adminChatId: string, callback: TelegramCallback) {
+  const data = callback.data ?? '';
+  const messageId = callback.message?.message_id;
+  if (data.startsWith('status:year:')) {
+    const year = Number(data.replace('status:year:', ''));
+    const keyboard = await buildStatusMonthKeyboard(year);
+    if (messageId) await telegramRequest(token, 'editMessageText', { chat_id: adminChatId, message_id: messageId, text: `📋 *Pilih bulan untuk melihat jadwal (${year}):*`, parse_mode: 'Markdown', reply_markup: keyboard });
+  } else if (data.startsWith('status:month:')) {
+    const [year, month] = data.replace('status:month:', '').split('-').map(Number);
+    const reply = await buildStatusReply(year, month);
+    if (messageId) await telegramRequest(token, 'editMessageText', { chat_id: adminChatId, message_id: messageId, text: reply, parse_mode: 'Markdown', reply_markup: { inline_keyboard: [[{ text: '🔙 Pilih bulan lain', callback_data: `status:year:${year}` }]] } });
+  }
+  if (callback.id) await telegramRequest(token, 'answerCallbackQuery', { callback_query_id: callback.id });
+}
+
 async function handleCalendarCallback(token: string, adminChatId: string, callback: TelegramCallback) {
   const data = callback.data ?? '';
   const messageId = callback.message?.message_id;
@@ -295,6 +337,8 @@ export async function POST(request: Request) {
     const data = update.callback_query.data ?? '';
     if (data.startsWith('cal:') || data === 'noop') {
       await handleCalendarCallback(token, adminChatId, update.callback_query);
+    } else if (data.startsWith('status:')) {
+      await handleStatusCallback(token, adminChatId, update.callback_query);
     } else {
       await handleReviewCallback(token, adminChatId, update.callback_query);
     }
@@ -308,7 +352,18 @@ export async function POST(request: Request) {
   const replyToText = message.reply_to_message?.text ?? '';
   const promptMatch = /Catatan Booking:\s*`?(\d{4}-\d{2}-\d{2})`?/.exec(replyToText);
 
-  if (promptMatch && !rawText.startsWith('/') && !['📅 Jadwal Bulan Ini', '🗓️ Kalender', 'ℹ️ Bantuan'].includes(rawText)) {
+  if (rawText === '📅 Jadwal Bulan Ini') {
+    const now = new Date();
+    await telegramRequest(token, 'sendMessage', {
+      chat_id: adminChatId,
+      text: `📋 *Pilih bulan untuk melihat jadwal (${now.getFullYear()}):*`,
+      parse_mode: 'Markdown',
+      reply_markup: await buildStatusMonthKeyboard(now.getFullYear()),
+    });
+    return Response.json({ ok: true });
+  }
+
+  if (promptMatch && !rawText.startsWith('/') && !['🗓️ Kalender', 'ℹ️ Bantuan'].includes(rawText)) {
     const targetDate = promptMatch[1];
     const note = rawText || 'Booked';
     await db.delete(bookedDates).where(eq(bookedDates.date, targetDate));
@@ -317,7 +372,7 @@ export async function POST(request: Request) {
       chat_id: adminChatId,
       text: `✅ *Tanggal Berhasil Ditandai BOOKED!*\n📅 *Tanggal:* \`${targetDate}\`\n📝 *Catatan:* ${note}`,
       parse_mode: 'Markdown',
-      reply_markup: defaultReplyKeyboard
+      reply_markup: defaultReplyKeyboard,
     });
     return Response.json({ ok: true });
   }
@@ -335,8 +390,9 @@ export async function POST(request: Request) {
       `_(Bisa format DD-MM-YYYY atau YYYY-MM-DD)_\n\n` +
       `2️⃣ *Membatalkan Booking:*\n` +
       `• \`/unbook 15-12-2026\`\n\n` +
-      `3️⃣ *Cek Jadwal Bulan Ini:*\n` +
-      `• Tekan tombol "📅 Jadwal Bulan Ini" di bawah atau ketik \`/status\`\n\n` +
+      `3️⃣ *Cek Jadwal:*\n` +
+      `• Tekan tombol "📅 Jadwal Bulan Ini" lalu pilih tahun dan bulan.\n` +
+      `• Ketik \`/status\` untuk membuka pilihan tahun dan bulan.\n\n` +
       `4️⃣ *Kalender Interaktif:*\n` +
       `• Tekan tombol "🗓️ Kalender" untuk memilih tanggal langsung di chat.`;
   } else if (command === '/cal' || command === '/calendar') {
@@ -344,6 +400,10 @@ export async function POST(request: Request) {
     const cal = await buildCalendarKeyboard(now.getFullYear(), now.getMonth() + 1);
     reply = `🗓️ *Kalender Jadwal (${cal.monthName} ${cal.year})*\n🔴 = Sudah Terisi (Booked)\n_Klik tanggal untuk aksi booking:_`;
     inlineMarkup = { inline_keyboard: cal.keyboard };
+  } else if (command === '/status') {
+    const now = new Date();
+    reply = `📋 *Pilih bulan untuk melihat jadwal (${now.getFullYear()}):*`;
+    inlineMarkup = await buildStatusMonthKeyboard(now.getFullYear());
   } else if (command === '/book') {
     const firstDate = normalizeDate(args[0]);
     if (!firstDate) {
@@ -376,25 +436,6 @@ export async function POST(request: Request) {
     } else {
       await db.delete(bookedDates).where(eq(bookedDates.date, targetDate));
       reply = `✅ Booking tanggal *${targetDate}* berhasil dibatalkan.`;
-    }
-  } else if (command === '/status') {
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = now.getMonth() + 1;
-    const from = `${year}-${String(month).padStart(2, '0')}-01`;
-    const lastDay = new Date(year, month, 0).getDate();
-    const to = `${year}-${String(month).padStart(2, '0')}-${String(lastDay).padStart(2, '0')}`;
-
-    const rows = await db.select({ date: bookedDates.date, note: bookedDates.note })
-      .from(bookedDates)
-      .where(and(eq(bookedDates.status, 'booked'), gte(bookedDates.date, from), lte(bookedDates.date, to)))
-      .orderBy(asc(bookedDates.date));
-
-    if (rows.length === 0) {
-      reply = `📋 *Jadwal Booking (${month}/${year}):*\nBelum ada tanggal yang terbooking bulan ini.`;
-    } else {
-      const items = rows.map(r => `• \`${r.date}\`: ${r.note || 'Booked'}`).join('\n\n');
-      reply = `📋 *Jadwal Booking (${month}/${year}):*\n\n${items}\n\n_Total: ${rows.length} hari terbooking._`;
     }
   } else {
     reply = `Perintah tidak dikenal. Tekan "ℹ️ Bantuan" atau ketik \`/help\`.`;
