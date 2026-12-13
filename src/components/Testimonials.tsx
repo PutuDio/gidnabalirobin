@@ -7,6 +7,7 @@ import { useTranslation } from '../lib/i18n';
 import { ChevronLeft, ChevronRight, X, Star, Send } from 'lucide-react';
 
 type TestimonialItem = {
+  id?: string;
   name: string;
   avatar: string;
   avatarEmoji?: string;
@@ -324,17 +325,16 @@ function ReviewForm({ t, lang }: { t: (key: string) => string; lang: 'en' | 'ru'
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 export default function Testimonials({ showForm = false }: { showForm?: boolean }) {
-  const { t, testimonialItems, i18n } = useTranslation('common');
+  const { t, i18n } = useTranslation('common');
   const lang = i18n.language as 'en' | 'ru';
 
   const [index, setIndex] = useState(0);
   const [modalItem, setModalItem] = useState<TestimonialItem | null>(null);
-  const [approvedItems, setApprovedItems] = useState<TestimonialItem[]>([]);
-  const items = [...approvedItems, ...(testimonialItems as unknown as TestimonialItem[])];
+  const [items, setItems] = useState<TestimonialItem[]>([]);
   useEffect(() => {
     fetch('/api/testimonials')
       .then(response => response.ok ? response.json() : Promise.reject(new Error('testimonials request failed')))
-      .then(data => setApprovedItems((data.testimonials as ApprovedReview[]).map(review => {
+      .then(data => setItems((data.testimonials as ApprovedReview[]).map(review => {
         const quoteText = extractFirstSentence(review.message);
         const fullParagraphs = splitIntoParagraphs(review.message);
         return {
@@ -350,15 +350,17 @@ export default function Testimonials({ showForm = false }: { showForm?: boolean 
       })))
       .catch(error => console.warn('Approved testimonials unavailable:', error));
   }, []);
-  // Auto-advance
   useEffect(() => {
-    if (modalItem) return; // pause saat modal terbuka
+    setIndex(current => Math.min(current, Math.max(items.length - 1, 0)));
+  }, [items.length]);
+  useEffect(() => {
+    if (modalItem || items.length < 2) return;
     const timer = setInterval(() => setIndex(p => (p + 1) % items.length), 5000);
     return () => clearInterval(timer);
   }, [items.length, modalItem]);
 
-  const handlePrev = () => setIndex(p => (p - 1 + items.length) % items.length);
-  const handleNext = () => setIndex(p => (p + 1) % items.length);
+  const handlePrev = () => setIndex(p => items.length ? (p - 1 + items.length) % items.length : 0);
+  const handleNext = () => setIndex(p => items.length ? (p + 1) % items.length : 0);
 
   const current = items[index];
   const hasMore = Boolean(
@@ -366,6 +368,20 @@ export default function Testimonials({ showForm = false }: { showForm?: boolean 
       current.full[lang].length > 1 || current.full[lang][0]?.trim() !== current.quote[lang]?.trim()
     )
   );
+  if (!current) {
+    return (
+      <section className="py-24 md:py-32 bg-white overflow-hidden" id="testimonials">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight tracking-tight" style={{ fontFamily: 'Outfit, sans-serif' }}>
+            {t('testimonials.title')}
+          </h2>
+          <p className="mt-8 text-muted">{t('testimonials.empty')}</p>
+        </div>
+        {showForm && <ReviewForm t={t} lang={lang} />}
+      </section>
+    );
+  }
+
   return (
     <>
       <section className="py-24 md:py-32 bg-white overflow-hidden" id="testimonials">

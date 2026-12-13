@@ -523,3 +523,10 @@
 - Hasil status menampilkan booking sesuai bulan dan tahun yang dipilih, dengan jarak antar booking tetap dipertahankan.
 - Tombol `🔙 Pilih bulan lain` tersedia setelah hasil tampil.
 - Verifikasi `npm run build` berhasil.
+
+## Checkpoint 2026-12-13 — Hapus data testimonial statis
+
+- `Testimonials.tsx` tidak lagi membaca atau menggabungkan `testimonialItems` dari `testimonials.json`; daftar review hanya berasal dari `/api/testimonials` dan review approved di Neon.
+- Saat belum ada review approved, komponen menampilkan pesan bilingual dan tetap merender form review pada `/testimonials`; carousel tidak mengakses item kosong dan tidak membuat timer modulo nol.
+- Locale menambahkan `testimonials.empty` untuk state kosong.
+- Verifikasi `npm run build` berhasil. Warning Browserslist tetap non-blocking.

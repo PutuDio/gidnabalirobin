@@ -12,6 +12,10 @@
       "en": "Close",
       "ru": "Закрыть"
     },
+    "empty": {
+      "en": "No approved reviews yet.",
+      "ru": "Одобренных отзывов пока нет."
+    },
     "tourLabel": {
       "en": "Tour",
       "ru": "Тур"
